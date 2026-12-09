@@ -1,0 +1,88 @@
+{
+  "code": "fr",
+  "version": 1,
+  "spec": {
+    "abc": "ABC",
+    "accentAmbiguous": [
+      "sur",
+      "mur",
+      "cote",
+      "pate",
+      "ecole",
+      "peche",
+      "pecher",
+      "tache",
+      "foret",
+      "cure",
+      "age"
+    ],
+    "alphabet": "abcdefghijklmnopqrstuvwxyzàâæçéèêëîïôœùûüÿ'",
+    "alts": {
+      "a": [
+        "à",
+        "â",
+        "æ",
+        "ä"
+      ],
+      "c": [
+        "ç"
+      ],
+      "e": [
+        "é",
+        "è",
+        "ê",
+        "ë"
+      ],
+      "i": [
+        "î",
+        "ï"
+      ],
+      "o": [
+        "ô",
+        "œ"
+      ],
+      "u": [
+        "ù",
+        "û",
+        "ü"
+      ],
+      "y": [
+        "ÿ"
+      ]
+    },
+    "apostrophe": true,
+    "capitalStarters": [
+      "Je",
+      "Le",
+      "La"
+    ],
+    "currency": "€",
+    "label": "FRA",
+    "layoutRows": "azertyuiop qsdfghjklm wxcvbn",
+    "lowerStarters": [
+      "je",
+      "le",
+      "de"
+    ],
+    "name": "Français",
+    "neighbourRows": "azertyuiop qsdfghjklm wxcvbn",
+    "returnTitles": [
+      "Aller",
+      "Rechercher",
+      "Envoyer",
+      "OK",
+      "Suivant",
+      "Rejoindre",
+      "Itinéraire"
+    ],
+    "singles": "aày",
+    "wideSlots": 10
+  },
+  "files": [
+    {
+      "name": "fr_50k.txt",
+      "sha256": "ac32d701585507a8cc5eceeac0f7e72dba0ce3d42e963d4b901f8908932633cb",
+      "size": 606659
+    }
+  ]
+}

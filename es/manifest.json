@@ -1,0 +1,85 @@
+{
+  "code": "es",
+  "version": 1,
+  "spec": {
+    "abc": "ABC",
+    "accentAmbiguous": [
+      "esta",
+      "este",
+      "ese",
+      "aquel",
+      "mas",
+      "aun",
+      "solo",
+      "que",
+      "como",
+      "cuando",
+      "donde",
+      "quien",
+      "cual",
+      "cuanto",
+      "porque",
+      "papa",
+      "mama",
+      "como",
+      "animo",
+      "esta"
+    ],
+    "alphabet": "abcdefghijklmnñopqrstuvwxyzáéíóúü",
+    "alts": {
+      "a": [
+        "á"
+      ],
+      "e": [
+        "é"
+      ],
+      "i": [
+        "í"
+      ],
+      "n": [
+        "ñ"
+      ],
+      "o": [
+        "ó"
+      ],
+      "u": [
+        "ú",
+        "ü"
+      ]
+    },
+    "apostrophe": false,
+    "capitalStarters": [
+      "Yo",
+      "Hola",
+      "El"
+    ],
+    "currency": "€",
+    "label": "ESP",
+    "layoutRows": "qwertyuiop asdfghjklñ zxcvbnm",
+    "lowerStarters": [
+      "de",
+      "la",
+      "que"
+    ],
+    "name": "Español",
+    "neighbourRows": "qwertyuiop asdfghjklñ zxcvbnm",
+    "returnTitles": [
+      "Ir",
+      "Buscar",
+      "Enviar",
+      "Listo",
+      "Siguiente",
+      "Unirse",
+      "Ruta"
+    ],
+    "singles": "aoy",
+    "wideSlots": 10
+  },
+  "files": [
+    {
+      "name": "es_50k.txt",
+      "sha256": "61f717db5545102739fc2644c9f5ef0e03e6d48a90cc070947bb40de0116a70a",
+      "size": 653966
+    }
+  ]
+}

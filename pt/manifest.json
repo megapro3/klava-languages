@@ -1,0 +1,83 @@
+{
+  "code": "pt",
+  "version": 1,
+  "spec": {
+    "abc": "ABC",
+    "accentAmbiguous": [
+      "esta",
+      "este",
+      "pais",
+      "para",
+      "pode",
+      "polo",
+      "avo",
+      "mas",
+      "sabia",
+      "duvida",
+      "publica",
+      "medico"
+    ],
+    "alphabet": "abcdefghijklmnopqrstuvwxyzáàâãçéêíóôõúü",
+    "alts": {
+      "a": [
+        "á",
+        "à",
+        "â",
+        "ã"
+      ],
+      "c": [
+        "ç"
+      ],
+      "e": [
+        "é",
+        "ê"
+      ],
+      "i": [
+        "í"
+      ],
+      "o": [
+        "ó",
+        "ô",
+        "õ"
+      ],
+      "u": [
+        "ú",
+        "ü"
+      ]
+    },
+    "apostrophe": false,
+    "capitalStarters": [
+      "Eu",
+      "O",
+      "A"
+    ],
+    "currency": "$",
+    "label": "POR",
+    "layoutRows": "qwertyuiop asdfghjkl zxcvbnm",
+    "lowerStarters": [
+      "de",
+      "que",
+      "o"
+    ],
+    "name": "Português",
+    "neighbourRows": "qwertyuiop asdfghjkl zxcvbnm",
+    "returnTitles": [
+      "Ir",
+      "Buscar",
+      "Enviar",
+      "Concluir",
+      "Seguinte",
+      "Entrar",
+      "Rota"
+    ],
+    "singles": "aeo",
+    "wideSlots": 10
+  },
+  "files": [
+    {
+      "name": "pt_50k.txt",
+      "sha256": "d170ffad274a2a9076e2bc1c28be7d1ee94839415c7d7e84087b4aff866d9874",
+      "size": 565263
+    }
+  ]
+}

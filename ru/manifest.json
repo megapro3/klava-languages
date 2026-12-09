@@ -1,0 +1,61 @@
+{
+  "code": "ru",
+  "version": 1,
+  "spec": {
+    "abc": "АБВ",
+    "accentAmbiguous": [],
+    "alphabet": "абвгдеёжзийклмнопрстуфхцчшщъыьэюя",
+    "alts": {
+      "е": [
+        "ё"
+      ],
+      "ь": [
+        "ъ"
+      ]
+    },
+    "apostrophe": false,
+    "capitalStarters": [
+      "Я",
+      "Ну",
+      "Ты"
+    ],
+    "currency": "₽",
+    "label": "РУС",
+    "layoutRows": "йцукенгшщзх фывапролджэ ячсмитьбю",
+    "lowerStarters": [
+      "как",
+      "я",
+      "ты"
+    ],
+    "name": "Русский",
+    "neighbourRows": "йцукенгшщзхъ фывапролджэ ячсмитьбю",
+    "returnTitles": [
+      "Перейти",
+      "Найти",
+      "Отправить",
+      "Готово",
+      "Далее",
+      "Войти",
+      "Маршрут"
+    ],
+    "singles": "авикосуя",
+    "wideSlots": 11
+  },
+  "files": [
+    {
+      "name": "ru_main.txt",
+      "sha256": "c1c3b5ab54c8684b11b05b47885c8e65f397e97188ea9d31141313f16989c29e",
+      "size": 2887985
+    },
+    {
+      "name": "ru_bigrams.txt",
+      "sha256": "551efd373c98a979576f3d6279030ad71898a842076d6dba108d25b7d15c79bd",
+      "size": 686146
+    },
+    {
+      "name": "extra_ru.txt",
+      "sha256": "04ee12956edd3c18566c8eff956678288f385ef70624a2f593378d5766cde4c9",
+      "size": 3278
+    }
+  ]
+}

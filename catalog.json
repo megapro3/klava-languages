@@ -7,6 +7,30 @@
       "size": 654876
     },
     {
+      "code": "es",
+      "name": "Español",
+      "version": 1,
+      "size": 653966
+    },
+    {
+      "code": "fr",
+      "name": "Français",
+      "version": 1,
+      "size": 606659
+    },
+    {
+      "code": "pt",
+      "name": "Português",
+      "version": 1,
+      "size": 565263
+    },
+    {
+      "code": "ru",
+      "name": "Русский",
+      "version": 1,
+      "size": 3577409
+    },
+    {
       "code": "uk",
       "name": "Українська",
       "version": 2,
