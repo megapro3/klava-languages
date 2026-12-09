@@ -1,0 +1,69 @@
+{
+  "code": "de",
+  "version": 1,
+  "spec": {
+    "label": "DEU",
+    "name": "Deutsch",
+    "abc": "ABC",
+    "currency": "€",
+    "alphabet": "abcdefghijklmnopqrstuvwxyzäöüß",
+    "neighbourRows": "qwertzuiopü asdfghjklöä yxcvbnm",
+    "layoutRows": "qwertzuiopü asdfghjklöä yxcvbnm",
+    "wideSlots": 11,
+    "singles": "ao",
+    "apostrophe": false,
+    "alts": {
+      "a": [
+        "ä",
+        "à",
+        "á",
+        "â"
+      ],
+      "o": [
+        "ö",
+        "ô",
+        "ó"
+      ],
+      "u": [
+        "ü",
+        "û",
+        "ú"
+      ],
+      "s": [
+        "ß"
+      ],
+      "e": [
+        "é",
+        "è",
+        "ê"
+      ]
+    },
+    "capitalStarters": [
+      "Ich",
+      "Das",
+      "Die"
+    ],
+    "lowerStarters": [
+      "ich",
+      "das",
+      "die"
+    ],
+    "returnTitles": [
+      "Los",
+      "Suchen",
+      "Senden",
+      "Fertig",
+      "Weiter",
+      "Beitreten",
+      "Route"
+    ],
+    "paste": "Einsetzen"
+  },
+  "files": [
+    {
+      "name": "de_50k.txt",
+      "sha256": "9fe5132a0dc0fd286d39b95515a252bbd641efb7f2aa1b3bf9f5dbaea284ce97",
+      "size": 654876
+    }
+  ]
+}

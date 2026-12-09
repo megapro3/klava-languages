@@ -1,0 +1,16 @@
+{
+  "packs": [
+    {
+      "code": "de",
+      "name": "Deutsch",
+      "version": 1,
+      "size": 654876
+    },
+    {
+      "code": "uk",
+      "name": "Українська",
+      "version": 2,
+      "size": 802899
+    }
+  ]
+}
