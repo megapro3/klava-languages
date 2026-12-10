@@ -1,0 +1,48 @@
+{
+  "code": "ms",
+  "version": 1,
+  "spec": {
+    "label": "MEL",
+    "name": "Bahasa Melayu",
+    "abc": "ABC",
+    "currency": "$",
+    "alphabet": "abcdefghijklmnopqrstuvwxyz",
+    "neighbourRows": "qwertyuiop asdfghjkl zxcvbnm",
+    "layoutRows": "qwertyuiop asdfghjkl zxcvbnm",
+    "wideSlots": 10,
+    "singles": "",
+    "apostrophe": false,
+    "alts": {
+      "e": [
+        "é"
+      ]
+    },
+    "capitalStarters": [
+      "Saya",
+      "Ini",
+      "Awak"
+    ],
+    "lowerStarters": [
+      "yang",
+      "di",
+      "ini"
+    ],
+    "returnTitles": [
+      "Pergi",
+      "Cari",
+      "Hantar",
+      "Selesai",
+      "Seterusnya",
+      "Sertai",
+      "Laluan"
+    ],
+    "paste": "Tampal"
+  },
+  "files": [
+    {
+      "name": "ms_50k.txt",
+      "sha256": "f7256fd3b31422d7ca9b950c3dbdf0171296cdb05aea5b9f1c9e8064136542e3",
+      "size": 544268
+    }
+  ]
+}

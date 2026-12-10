@@ -19,6 +19,12 @@
       "size": 653966
     },
     {
+      "code": "fa",
+      "name": "فارسی",
+      "version": 1,
+      "size": 576957
+    },
+    {
       "code": "fr",
       "name": "Français",
       "version": 1,
@@ -35,6 +41,12 @@
       "name": "Italiano",
       "version": 1,
       "size": 646773
+    },
+    {
+      "code": "ms",
+      "name": "Bahasa Melayu",
+      "version": 1,
+      "size": 544268
     },
     {
       "code": "pl",
