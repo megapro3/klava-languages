@@ -1,0 +1,64 @@
+{
+  "code": "sr",
+  "version": 1,
+  "spec": {
+    "label": "SRP",
+    "name": "Srpski",
+    "abc": "ABC",
+    "currency": "€",
+    "alphabet": "abcdefghijklmnopqrstuvwxyzčćđšž",
+    "neighbourRows": "qwertzuiopšđ asdfghjklčćž yxcvbnm",
+    "layoutRows": "qwertzuiopšđ asdfghjklčćž yxcvbnm",
+    "wideSlots": 12,
+    "singles": "aiuosk",
+    "apostrophe": false,
+    "alts": {
+      "c": [
+        "č",
+        "ć"
+      ],
+      "s": [
+        "š"
+      ],
+      "z": [
+        "ž"
+      ],
+      "d": [
+        "đ"
+      ]
+    },
+    "capitalStarters": [
+      "Ja",
+      "Da",
+      "To"
+    ],
+    "lowerStarters": [
+      "da",
+      "je",
+      "se"
+    ],
+    "returnTitles": [
+      "Idi",
+      "Traži",
+      "Pošalji",
+      "Gotovo",
+      "Dalje",
+      "Pridruži se",
+      "Ruta"
+    ],
+    "paste": "Nalepi",
+    "accentAmbiguous": [
+      "sto",
+      "reci",
+      "kuca",
+      "cas"
+    ]
+  },
+  "files": [
+    {
+      "name": "sr_50k.txt",
+      "sha256": "e196658a4cfeb24849fd65eec9c27d579c6e6f8d12be27b96de78b35d0611f6c",
+      "size": 587997
+    }
+  ]
+}

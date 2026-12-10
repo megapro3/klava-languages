@@ -1,0 +1,78 @@
+{
+  "code": "pl",
+  "version": 1,
+  "spec": {
+    "label": "POL",
+    "name": "Polski",
+    "abc": "ABC",
+    "currency": "€",
+    "alphabet": "abcdefghijklmnopqrstuvwxyząćęłńóśźż",
+    "neighbourRows": "qwertyuiop asdfghjkl zxcvbnm",
+    "layoutRows": "qwertyuiop asdfghjkl zxcvbnm",
+    "wideSlots": 10,
+    "singles": "aiouwz",
+    "apostrophe": false,
+    "alts": {
+      "a": [
+        "ą"
+      ],
+      "c": [
+        "ć"
+      ],
+      "e": [
+        "ę"
+      ],
+      "l": [
+        "ł"
+      ],
+      "n": [
+        "ń"
+      ],
+      "o": [
+        "ó"
+      ],
+      "s": [
+        "ś"
+      ],
+      "z": [
+        "ż",
+        "ź"
+      ]
+    },
+    "capitalStarters": [
+      "Ja",
+      "To",
+      "Nie"
+    ],
+    "lowerStarters": [
+      "to",
+      "nie",
+      "się"
+    ],
+    "returnTitles": [
+      "Idź",
+      "Szukaj",
+      "Wyślij",
+      "Gotowe",
+      "Dalej",
+      "Dołącz",
+      "Trasa"
+    ],
+    "paste": "Wklej",
+    "accentAmbiguous": [
+      "ze",
+      "sad",
+      "laska",
+      "los",
+      "kat",
+      "lek"
+    ]
+  },
+  "files": [
+    {
+      "name": "pl_50k.txt",
+      "sha256": "462b9f4738874bd81fc9e0c4141e72f294d7fc4959af95f9d0d79ab9adbb3e48",
+      "size": 672916
+    }
+  ]
+}

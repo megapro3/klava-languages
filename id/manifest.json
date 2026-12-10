@@ -1,0 +1,48 @@
+{
+  "code": "id",
+  "version": 1,
+  "spec": {
+    "label": "IND",
+    "name": "Bahasa Indonesia",
+    "abc": "ABC",
+    "currency": "$",
+    "alphabet": "abcdefghijklmnopqrstuvwxyz",
+    "neighbourRows": "qwertyuiop asdfghjkl zxcvbnm",
+    "layoutRows": "qwertyuiop asdfghjkl zxcvbnm",
+    "wideSlots": 10,
+    "singles": "",
+    "apostrophe": false,
+    "alts": {
+      "e": [
+        "é"
+      ]
+    },
+    "capitalStarters": [
+      "Aku",
+      "Saya",
+      "Ini"
+    ],
+    "lowerStarters": [
+      "yang",
+      "di",
+      "ini"
+    ],
+    "returnTitles": [
+      "Buka",
+      "Cari",
+      "Kirim",
+      "Selesai",
+      "Berikutnya",
+      "Gabung",
+      "Rute"
+    ],
+    "paste": "Tempel"
+  },
+  "files": [
+    {
+      "name": "id_50k.txt",
+      "sha256": "9230d4be54ed46f82903a143c0d796dc3566a91bd5125a1008b83e867544cf57",
+      "size": 549757
+    }
+  ]
+}

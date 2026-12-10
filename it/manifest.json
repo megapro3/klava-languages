@@ -1,0 +1,77 @@
+{
+  "code": "it",
+  "version": 1,
+  "spec": {
+    "label": "ITA",
+    "name": "Italiano",
+    "abc": "ABC",
+    "currency": "€",
+    "alphabet": "abcdefghijklmnopqrstuvwxyzàèéìíòóùú'",
+    "neighbourRows": "qwertyuiop asdfghjkl zxcvbnm",
+    "layoutRows": "qwertyuiop asdfghjkl zxcvbnm",
+    "wideSlots": 10,
+    "singles": "aeèio",
+    "apostrophe": true,
+    "alts": {
+      "a": [
+        "à"
+      ],
+      "e": [
+        "è",
+        "é"
+      ],
+      "i": [
+        "ì",
+        "í"
+      ],
+      "o": [
+        "ò",
+        "ó"
+      ],
+      "u": [
+        "ù",
+        "ú"
+      ]
+    },
+    "capitalStarters": [
+      "Io",
+      "Il",
+      "La"
+    ],
+    "lowerStarters": [
+      "che",
+      "di",
+      "la"
+    ],
+    "returnTitles": [
+      "Vai",
+      "Cerca",
+      "Invia",
+      "Fine",
+      "Avanti",
+      "Accedi",
+      "Percorso"
+    ],
+    "paste": "Incolla",
+    "accentAmbiguous": [
+      "e",
+      "da",
+      "li",
+      "la",
+      "si",
+      "se",
+      "te",
+      "ne",
+      "pero",
+      "meta",
+      "papa"
+    ]
+  },
+  "files": [
+    {
+      "name": "it_50k.txt",
+      "sha256": "b17585b007fe136884f81e02af9b003cc683be186fb46175c61cd476af9326bd",
+      "size": 646773
+    }
+  ]
+}

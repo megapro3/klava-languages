@@ -1,0 +1,63 @@
+{
+  "code": "tr",
+  "version": 1,
+  "spec": {
+    "label": "TUR",
+    "name": "Türkçe",
+    "abc": "ABC",
+    "currency": "₺",
+    "alphabet": "abcdefghijklmnopqrstuvwxyzçğıöşüâîû",
+    "neighbourRows": "qwertyuıopğü asdfghjklşi zxcvbnmöç",
+    "layoutRows": "qwertyuıopğü asdfghjklşi zxcvbnmöç",
+    "wideSlots": 12,
+    "singles": "o",
+    "apostrophe": false,
+    "alts": {
+      "a": [
+        "â"
+      ],
+      "i": [
+        "î"
+      ],
+      "u": [
+        "û"
+      ]
+    },
+    "capitalStarters": [
+      "Ben",
+      "Bu",
+      "Bir"
+    ],
+    "lowerStarters": [
+      "bir",
+      "bu",
+      "ve"
+    ],
+    "returnTitles": [
+      "Git",
+      "Ara",
+      "Gönder",
+      "Bitti",
+      "İleri",
+      "Katıl",
+      "Rota"
+    ],
+    "paste": "Yapıştır",
+    "accentAmbiguous": [
+      "su",
+      "on",
+      "sok",
+      "tas",
+      "kar",
+      "oz",
+      "ac"
+    ]
+  },
+  "files": [
+    {
+      "name": "tr_50k.txt",
+      "sha256": "df358721654c8673c616600125f1919622c0ae418da99f19a854412b2d9b6d7d",
+      "size": 702343
+    }
+  ]
+}

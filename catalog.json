@@ -19,6 +19,24 @@
       "size": 606659
     },
     {
+      "code": "id",
+      "name": "Bahasa Indonesia",
+      "version": 1,
+      "size": 549757
+    },
+    {
+      "code": "it",
+      "name": "Italiano",
+      "version": 1,
+      "size": 646773
+    },
+    {
+      "code": "pl",
+      "name": "Polski",
+      "version": 1,
+      "size": 672916
+    },
+    {
       "code": "pt",
       "name": "Português",
       "version": 1,
@@ -29,6 +47,18 @@
       "name": "Русский",
       "version": 1,
       "size": 3577409
+    },
+    {
+      "code": "sr",
+      "name": "Srpski",
+      "version": 1,
+      "size": 587997
+    },
+    {
+      "code": "tr",
+      "name": "Türkçe",
+      "version": 1,
+      "size": 702343
     },
     {
       "code": "uk",
