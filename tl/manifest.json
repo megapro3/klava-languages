@@ -1,0 +1,48 @@
+{
+  "code": "tl",
+  "version": 1,
+  "spec": {
+    "label": "FIL",
+    "name": "Filipino",
+    "abc": "ABC",
+    "currency": "₱",
+    "alphabet": "abcdefghijklmnopqrstuvwxyzñ",
+    "neighbourRows": "qwertyuiop asdfghjkl zxcvbnm",
+    "layoutRows": "qwertyuiop asdfghjkl zxcvbnm",
+    "wideSlots": 10,
+    "singles": "o",
+    "apostrophe": false,
+    "alts": {
+      "n": [
+        "ñ"
+      ]
+    },
+    "capitalStarters": [
+      "Ako",
+      "Ang",
+      "Hindi"
+    ],
+    "lowerStarters": [
+      "ang",
+      "sa",
+      "na"
+    ],
+    "returnTitles": [
+      "Punta",
+      "Hanapin",
+      "Ipadala",
+      "Tapos",
+      "Susunod",
+      "Sumali",
+      "Ruta"
+    ],
+    "paste": "I-paste"
+  },
+  "files": [
+    {
+      "name": "tl_50k.txt",
+      "sha256": "909dac6ff10f16c15cb64a7db03476336447625634ca338f96f724e290829ee8",
+      "size": 103638
+    }
+  ]
+}

@@ -31,6 +31,12 @@
       "size": 606659
     },
     {
+      "code": "hy",
+      "name": "Հայերեն",
+      "version": 1,
+      "size": 114420
+    },
+    {
       "code": "id",
       "name": "Bahasa Indonesia",
       "version": 1,
@@ -41,6 +47,12 @@
       "name": "Italiano",
       "version": 1,
       "size": 646773
+    },
+    {
+      "code": "kk",
+      "name": "Қазақша",
+      "version": 1,
+      "size": 80546
     },
     {
       "code": "ms",
@@ -71,6 +83,12 @@
       "name": "Srpski",
       "version": 1,
       "size": 587997
+    },
+    {
+      "code": "tl",
+      "name": "Filipino",
+      "version": 1,
+      "size": 103638
     },
     {
       "code": "tr",
