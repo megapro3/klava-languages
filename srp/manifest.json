@@ -1,0 +1,44 @@
+{
+  "code": "srp",
+  "version": 1,
+  "spec": {
+    "label": "СРП",
+    "name": "Српски",
+    "abc": "АБВ",
+    "currency": "€",
+    "alphabet": "абвгдђежзијклљмнњопрстћуфхцчџш",
+    "neighbourRows": "љњертзуиопшђ асдфгхјклчћж џцвбнм",
+    "layoutRows": "љњертзуиопшђ асдфгхјклчћж џцвбнм",
+    "wideSlots": 12,
+    "singles": "аиуоск",
+    "apostrophe": false,
+    "alts": {},
+    "capitalStarters": [
+      "Ја",
+      "Да",
+      "То"
+    ],
+    "lowerStarters": [
+      "да",
+      "је",
+      "се"
+    ],
+    "returnTitles": [
+      "Иди",
+      "Тражи",
+      "Пошаљи",
+      "Готово",
+      "Даље",
+      "Придружи се",
+      "Рута"
+    ],
+    "paste": "Налепи"
+  },
+  "files": [
+    {
+      "name": "srp_50k.txt",
+      "sha256": "501db0eac56a09e29faa8eeb0eba8f96825a4420b1a64a2a0f9922953f8276db",
+      "size": 879923
+    }
+  ]
+}
