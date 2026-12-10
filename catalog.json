@@ -7,6 +7,12 @@
       "size": 716639
     },
     {
+      "code": "bn",
+      "name": "বাংলা",
+      "version": 1,
+      "size": 1052003
+    },
+    {
       "code": "de",
       "name": "Deutsch",
       "version": 1,
@@ -29,6 +35,12 @@
       "name": "Français",
       "version": 1,
       "size": 606659
+    },
+    {
+      "code": "hi",
+      "name": "हिन्दी",
+      "version": 1,
+      "size": 404120
     },
     {
       "code": "hy",
@@ -61,6 +73,12 @@
       "size": 687951
     },
     {
+      "code": "ml",
+      "name": "മലയാളം",
+      "version": 1,
+      "size": 1439898
+    },
+    {
       "code": "ms",
       "name": "Bahasa Melayu",
       "version": 1,
@@ -89,6 +107,24 @@
       "name": "Srpski",
       "version": 1,
       "size": 587997
+    },
+    {
+      "code": "ta",
+      "name": "தமிழ்",
+      "version": 2,
+      "size": 532251
+    },
+    {
+      "code": "te",
+      "name": "తెలుగు",
+      "version": 1,
+      "size": 293970
+    },
+    {
+      "code": "th",
+      "name": "ไทย",
+      "version": 1,
+      "size": 912929
     },
     {
       "code": "tl",
