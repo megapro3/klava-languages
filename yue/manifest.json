@@ -1,0 +1,44 @@
+{
+  "code": "yue",
+  "version": 2,
+  "spec": {
+    "label": "粵",
+    "name": "粵語",
+    "abc": "ABC",
+    "currency": "$",
+    "alphabet": "abcdefghijklmnopqrstuvwxyz",
+    "neighbourRows": "qwertyuiop asdfghjkl zxcvbnm",
+    "layoutRows": "qwertyuiop asdfghjkl zxcvbnm",
+    "wideSlots": 10,
+    "singles": "abcdefghijklmnopqrstuvwxyz",
+    "apostrophe": false,
+    "alts": {},
+    "capitalStarters": [
+      "我",
+      "你",
+      "好"
+    ],
+    "lowerStarters": [
+      "我",
+      "你",
+      "好"
+    ],
+    "returnTitles": [
+      "前往",
+      "搜尋",
+      "傳送",
+      "完成",
+      "下一步",
+      "加入",
+      "路線"
+    ],
+    "paste": "貼上"
+  },
+  "files": [
+    {
+      "name": "yue_50k.txt",
+      "sha256": "13405940337235e727f92d1ac28c4776bc1d761185679fb31639456110c6e62f",
+      "size": 1070197
+    }
+  ]
+}
