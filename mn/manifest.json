@@ -1,0 +1,51 @@
+{
+  "code": "mn",
+  "version": 4,
+  "spec": {
+    "label": "МОН",
+    "name": "Монгол",
+    "abc": "АБВ",
+    "currency": "₮",
+    "alphabet": "абвгдежзийклмнопрстуфхцчшщъыьэюяёөү",
+    "neighbourRows": "йцукенгшщзх фывапролджэ ячсмитьбю",
+    "layoutRows": "йцукенгшщзх фывапролджэ ячсмитьбю",
+    "wideSlots": 11,
+    "singles": "",
+    "apostrophe": false,
+    "alts": {
+      "е": [
+        "ё"
+      ],
+      "ь": [
+        "ъ"
+      ]
+    },
+    "capitalStarters": [
+      "Нь",
+      "Юм",
+      "Байна"
+    ],
+    "lowerStarters": [
+      "нь",
+      "юм",
+      "байна"
+    ],
+    "returnTitles": [
+      "Go",
+      "Search",
+      "Send",
+      "Done",
+      "Next",
+      "Join",
+      "Route"
+    ],
+    "topRow": "өү"
+  },
+  "files": [
+    {
+      "name": "mn_50k.txt",
+      "sha256": "a9cdde08ae8c2b63555517727ca26ae15cb75d782d7e9fc9f8f51212e74d6c02",
+      "size": 947332
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "code": "fi",
+  "version": 4,
+  "spec": {
+    "label": "FIN",
+    "name": "Suomi",
+    "abc": "ABC",
+    "currency": "€",
+    "alphabet": "abcdefghijklmnopqrstuvwxyzåöäšž",
+    "neighbourRows": "qwertyuiopå asdfghjklöä zxcvbnm",
+    "layoutRows": "qwertyuiopå asdfghjklöä zxcvbnm",
+    "wideSlots": 11,
+    "singles": "",
+    "apostrophe": false,
+    "alts": {
+      "s": [
+        "š"
+      ],
+      "z": [
+        "ž"
+      ]
+    },
+    "capitalStarters": [
+      "On",
+      "Ei",
+      "Ja"
+    ],
+    "lowerStarters": [
+      "on",
+      "ei",
+      "ja"
+    ],
+    "returnTitles": [
+      "Mene",
+      "Hae",
+      "Lähetä",
+      "Valmis",
+      "Seuraava",
+      "Liity",
+      "Reitti"
+    ],
+    "paste": "Sijoita"
+  },
+  "files": [
+    {
+      "name": "fi_50k.txt",
+      "sha256": "7bd50b2feec73b33a9961faaff7fd207792214c637b830d7322c570ef2ff1ef7",
+      "size": 687077
+    }
+  ]
+}

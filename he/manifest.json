@@ -1,0 +1,44 @@
+{
+  "code": "he",
+  "version": 4,
+  "spec": {
+    "label": "עבר",
+    "name": "עברית",
+    "abc": "אבג",
+    "currency": "₪",
+    "alphabet": "אבגדהוזחטיךכלםמןנסעףפץצקרשת",
+    "neighbourRows": "קראטוןםפ שדגכעיחלךף זסבהנמצתץ",
+    "layoutRows": "קראטוןםפ שדגכעיחלךף זסבהנמצתץ",
+    "wideSlots": 10,
+    "singles": "",
+    "apostrophe": false,
+    "alts": {},
+    "capitalStarters": [
+      "לא",
+      "את",
+      "אני"
+    ],
+    "lowerStarters": [
+      "לא",
+      "את",
+      "אני"
+    ],
+    "returnTitles": [
+      "עבור",
+      "חפש",
+      "שלח",
+      "סיום",
+      "הבא",
+      "הצטרף",
+      "מסלול"
+    ],
+    "paste": "הדבק"
+  },
+  "files": [
+    {
+      "name": "he_50k.txt",
+      "sha256": "e44c8cb479b4e37094c3afb4cd23e9c8359a617eba6607bc7db25db185baebb6",
+      "size": 778635
+    }
+  ]
+}

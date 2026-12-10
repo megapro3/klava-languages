@@ -1,0 +1,44 @@
+{
+  "code": "sw",
+  "version": 4,
+  "spec": {
+    "label": "SWA",
+    "name": "Kiswahili",
+    "abc": "ABC",
+    "currency": "$",
+    "alphabet": "abcdefghijklmnopqrstuvwxyz'",
+    "neighbourRows": "qwertyuiop asdfghjkl zxcvbnm",
+    "layoutRows": "qwertyuiop asdfghjkl zxcvbnm",
+    "wideSlots": 10,
+    "singles": "",
+    "apostrophe": true,
+    "alts": {},
+    "capitalStarters": [
+      "Ya",
+      "Na",
+      "Wa"
+    ],
+    "lowerStarters": [
+      "ya",
+      "na",
+      "wa"
+    ],
+    "returnTitles": [
+      "Nenda",
+      "Tafuta",
+      "Tuma",
+      "Imekamilika",
+      "Ifuatayo",
+      "Jiunge",
+      "Njia"
+    ],
+    "paste": "Bandika"
+  },
+  "files": [
+    {
+      "name": "sw_50k.txt",
+      "sha256": "8a4c3083833848a9b7e7ba61beb5c2581c018801afcb23b9d9146d8e7e25dca1",
+      "size": 496322
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "code": "ce",
+  "version": 4,
+  "spec": {
+    "label": "НОХ",
+    "name": "Нохчийн",
+    "abc": "АБВ",
+    "currency": "₽",
+    "alphabet": "абвгдежзийклмнопрстуфхцчшщъыьэюяёӏ",
+    "neighbourRows": "йцукенгшщзх фывапролджэ ячсмитьбю",
+    "layoutRows": "йцукенгшщзх фывапролджэ ячсмитьбю",
+    "wideSlots": 11,
+    "singles": "",
+    "apostrophe": false,
+    "alts": {
+      "е": [
+        "ё"
+      ],
+      "ь": [
+        "ъ"
+      ]
+    },
+    "capitalStarters": [
+      "Цӏе",
+      "Юьхьанца",
+      "Йолу"
+    ],
+    "lowerStarters": [
+      "цӏе",
+      "юьхьанца",
+      "йолу"
+    ],
+    "returnTitles": [
+      "Go",
+      "Search",
+      "Send",
+      "Done",
+      "Next",
+      "Join",
+      "Route"
+    ],
+    "topRow": "ӏ"
+  },
+  "files": [
+    {
+      "name": "ce_50k.txt",
+      "sha256": "a8c09b2a736da6a367b98f6d0bba80e328609fb5bccdbcef400af3e2033a4976",
+      "size": 624182
+    }
+  ]
+}

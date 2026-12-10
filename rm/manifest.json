@@ -1,0 +1,60 @@
+{
+  "code": "rm",
+  "version": 4,
+  "spec": {
+    "label": "ROH",
+    "name": "Rumantsch",
+    "abc": "ABC",
+    "currency": "€",
+    "alphabet": "abcdefghijklmnopqrstuvwxyzàèéìòù'",
+    "neighbourRows": "qwertzuiop asdfghjkl yxcvbnm",
+    "layoutRows": "qwertzuiop asdfghjkl yxcvbnm",
+    "wideSlots": 10,
+    "singles": "ae",
+    "apostrophe": true,
+    "alts": {
+      "a": [
+        "à"
+      ],
+      "e": [
+        "è",
+        "é"
+      ],
+      "i": [
+        "ì"
+      ],
+      "o": [
+        "ò"
+      ],
+      "u": [
+        "ù"
+      ]
+    },
+    "capitalStarters": [
+      "Da",
+      "La",
+      "Il"
+    ],
+    "lowerStarters": [
+      "da",
+      "la",
+      "il"
+    ],
+    "returnTitles": [
+      "Go",
+      "Search",
+      "Send",
+      "Done",
+      "Next",
+      "Join",
+      "Route"
+    ]
+  },
+  "files": [
+    {
+      "name": "rm_50k.txt",
+      "sha256": "246293f9cc463706dcf03f59bb39d31ec36334b25cacf615e15924fe5c22f777",
+      "size": 230625
+    }
+  ]
+}

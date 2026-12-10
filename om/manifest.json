@@ -1,0 +1,43 @@
+{
+  "code": "om",
+  "version": 4,
+  "spec": {
+    "label": "ORM",
+    "name": "Oromoo",
+    "abc": "ABC",
+    "currency": "$",
+    "alphabet": "abcdefghijklmnopqrstuvwxyz'",
+    "neighbourRows": "qwertyuiop asdfghjkl zxcvbnm",
+    "layoutRows": "qwertyuiop asdfghjkl zxcvbnm",
+    "wideSlots": 10,
+    "singles": "",
+    "apostrophe": true,
+    "alts": {},
+    "capitalStarters": [
+      "Kan",
+      "Fi",
+      "Hin"
+    ],
+    "lowerStarters": [
+      "kan",
+      "fi",
+      "hin"
+    ],
+    "returnTitles": [
+      "Go",
+      "Search",
+      "Send",
+      "Done",
+      "Next",
+      "Join",
+      "Route"
+    ]
+  },
+  "files": [
+    {
+      "name": "om_50k.txt",
+      "sha256": "85d6a181b142597f712989007e87cd71009cb990a85e356fb44477affa5f1e0a",
+      "size": 325709
+    }
+  ]
+}

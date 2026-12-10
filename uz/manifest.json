@@ -1,0 +1,43 @@
+{
+  "code": "uz",
+  "version": 4,
+  "spec": {
+    "label": "UZB",
+    "name": "Oʻzbekcha",
+    "abc": "ABC",
+    "currency": "$",
+    "alphabet": "abcdefghijklmnopqrstuvwxyz'",
+    "neighbourRows": "qwertyuiop asdfghjkl' zxcvbnm",
+    "layoutRows": "qwertyuiop asdfghjkl' zxcvbnm",
+    "wideSlots": 10,
+    "singles": "u",
+    "apostrophe": true,
+    "alts": {},
+    "capitalStarters": [
+      "Va",
+      "Bilan",
+      "Bir"
+    ],
+    "lowerStarters": [
+      "va",
+      "bilan",
+      "bir"
+    ],
+    "returnTitles": [
+      "Go",
+      "Search",
+      "Send",
+      "Done",
+      "Next",
+      "Join",
+      "Route"
+    ]
+  },
+  "files": [
+    {
+      "name": "uz_50k.txt",
+      "sha256": "1a15f7ab3cada15bfb11aca9daf3ba7258550323162fbe30d11af76dcf6b4fc6",
+      "size": 610055
+    }
+  ]
+}

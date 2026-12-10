@@ -1,0 +1,51 @@
+{
+  "code": "et",
+  "version": 4,
+  "spec": {
+    "label": "EST",
+    "name": "Eesti",
+    "abc": "ABC",
+    "currency": "€",
+    "alphabet": "abcdefghijklmnopqrstuvwxyzüõöäšž",
+    "neighbourRows": "qwertyuiopüõ asdfghjklöä zxcvbnm",
+    "layoutRows": "qwertyuiopüõ asdfghjklöä zxcvbnm",
+    "wideSlots": 12,
+    "singles": "",
+    "apostrophe": false,
+    "alts": {
+      "s": [
+        "š"
+      ],
+      "z": [
+        "ž"
+      ]
+    },
+    "capitalStarters": [
+      "On",
+      "Ma",
+      "Ei"
+    ],
+    "lowerStarters": [
+      "on",
+      "ma",
+      "ei"
+    ],
+    "returnTitles": [
+      "Mine",
+      "Otsi",
+      "Saada",
+      "Valmis",
+      "Järgmine",
+      "Liitu",
+      "Marsruut"
+    ],
+    "paste": "Kleebi"
+  },
+  "files": [
+    {
+      "name": "et_50k.txt",
+      "sha256": "426bca4f284a590b3c63751565976a351565839120efa511c29659bd066f30eb",
+      "size": 616363
+    }
+  ]
+}

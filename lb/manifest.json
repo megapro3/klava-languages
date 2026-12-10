@@ -1,0 +1,51 @@
+{
+  "code": "lb",
+  "version": 4,
+  "spec": {
+    "label": "LTZ",
+    "name": "Lëtzebuergesch",
+    "abc": "ABC",
+    "currency": "€",
+    "alphabet": "abcdefghijklmnopqrstuvwxyzéëä'",
+    "neighbourRows": "qwertzuiop asdfghjkl yxcvbnm",
+    "layoutRows": "qwertzuiop asdfghjkl yxcvbnm",
+    "wideSlots": 10,
+    "singles": "",
+    "apostrophe": true,
+    "alts": {
+      "e": [
+        "é",
+        "ë"
+      ],
+      "a": [
+        "ä"
+      ]
+    },
+    "capitalStarters": [
+      "An",
+      "De",
+      "Vun"
+    ],
+    "lowerStarters": [
+      "an",
+      "de",
+      "vun"
+    ],
+    "returnTitles": [
+      "Go",
+      "Search",
+      "Send",
+      "Done",
+      "Next",
+      "Join",
+      "Route"
+    ]
+  },
+  "files": [
+    {
+      "name": "lb_50k.txt",
+      "sha256": "a51e6931fa459e592c4b2238b5be6ca5bcde1be0c13f2c8f25fd97425217ee5b",
+      "size": 590944
+    }
+  ]
+}

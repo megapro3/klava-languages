@@ -1,0 +1,51 @@
+{
+  "code": "gu",
+  "version": 4,
+  "spec": {
+    "label": "ગુજ",
+    "name": "ગુજરાતી",
+    "abc": "કખગ",
+    "currency": "₹",
+    "alphabet": "ઁંઃઅઆઇઈઉઊએઐઓઔકખગઘઙચછજઝઞટઠડઢણતથદધનપફબભમયરલળવશષસહ઼ાિીુૂૃૅેૈૉોૌ્",
+    "neighbourRows": "ૌૈાીૂબહગદજડ઼ ોે્િુપરકતચટ ંમનવલસય",
+    "layoutRows": "ૌૈાીૂબહગદજડ઼ ોે્િુપરકતચટ ંમનવલસય",
+    "wideSlots": 12,
+    "singles": "",
+    "apostrophe": false,
+    "alts": {
+      "્": [
+        "ૃ",
+        "ૉ",
+        "ૅ",
+        "ઃ"
+      ]
+    },
+    "capitalStarters": [
+      "છે",
+      "અને",
+      "કે"
+    ],
+    "lowerStarters": [
+      "છે",
+      "અને",
+      "કે"
+    ],
+    "returnTitles": [
+      "Go",
+      "Search",
+      "Send",
+      "Done",
+      "Next",
+      "Join",
+      "Route"
+    ],
+    "shiftRows": "ઔઐઆઈઊભઙઘધઝઢઞ ઓએઅઇઉફરખથછઠ ઁણનવળશષ"
+  },
+  "files": [
+    {
+      "name": "gu_50k.txt",
+      "sha256": "67b67ae366e58ddb7b0bcba91e4dfea42e33c96f73b2951706669b873855a907",
+      "size": 1191792
+    }
+  ]
+}

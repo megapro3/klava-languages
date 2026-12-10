@@ -1,0 +1,64 @@
+{
+  "code": "ca",
+  "version": 4,
+  "spec": {
+    "label": "CAT",
+    "name": "Català",
+    "abc": "ABC",
+    "currency": "€",
+    "alphabet": "abcdefghijklmnopqrstuvwxyzçàéèíïóòúü'",
+    "neighbourRows": "qwertyuiop asdfghjklç zxcvbnm",
+    "layoutRows": "qwertyuiop asdfghjklç zxcvbnm",
+    "wideSlots": 10,
+    "singles": "aio",
+    "apostrophe": true,
+    "alts": {
+      "a": [
+        "à"
+      ],
+      "e": [
+        "é",
+        "è"
+      ],
+      "i": [
+        "í",
+        "ï"
+      ],
+      "o": [
+        "ó",
+        "ò"
+      ],
+      "u": [
+        "ú",
+        "ü"
+      ]
+    },
+    "capitalStarters": [
+      "Que",
+      "No",
+      "De"
+    ],
+    "lowerStarters": [
+      "que",
+      "no",
+      "de"
+    ],
+    "returnTitles": [
+      "Anar",
+      "Cercar",
+      "Enviar",
+      "Fet",
+      "Següent",
+      "Unir-se",
+      "Ruta"
+    ],
+    "paste": "Enganxar"
+  },
+  "files": [
+    {
+      "name": "ca_50k.txt",
+      "sha256": "38d65c3ec56c0992cfb8b28828874c3755ba4640cf0fad4bf886edf140eb9a85",
+      "size": 447669
+    }
+  ]
+}

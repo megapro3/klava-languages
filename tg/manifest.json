@@ -1,0 +1,51 @@
+{
+  "code": "tg",
+  "version": 4,
+  "spec": {
+    "label": "ТОҶ",
+    "name": "Тоҷикӣ",
+    "abc": "АБВ",
+    "currency": "$",
+    "alphabet": "абвгдежзийклмнопрстуфхцчшщъыьэюяёғӣқӯҳҷ",
+    "neighbourRows": "йцукенгшщзх фывапролджэ ячсмитьбю",
+    "layoutRows": "йцукенгшщзх фывапролджэ ячсмитьбю",
+    "wideSlots": 11,
+    "singles": "уо",
+    "apostrophe": false,
+    "alts": {
+      "е": [
+        "ё"
+      ],
+      "ь": [
+        "ъ"
+      ]
+    },
+    "capitalStarters": [
+      "Дар",
+      "Ва",
+      "Ба"
+    ],
+    "lowerStarters": [
+      "дар",
+      "ва",
+      "ба"
+    ],
+    "returnTitles": [
+      "Go",
+      "Search",
+      "Send",
+      "Done",
+      "Next",
+      "Join",
+      "Route"
+    ],
+    "topRow": "ғӣқӯҳҷ"
+  },
+  "files": [
+    {
+      "name": "tg_50k.txt",
+      "sha256": "0528bb34b4d18c76ffb4a37437e2c6dee8ddbe13da1237af6b91e7f8aebdefa8",
+      "size": 919037
+    }
+  ]
+}

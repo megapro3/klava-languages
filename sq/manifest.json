@@ -1,0 +1,44 @@
+{
+  "code": "sq",
+  "version": 4,
+  "spec": {
+    "label": "SQI",
+    "name": "Shqip",
+    "abc": "ABC",
+    "currency": "€",
+    "alphabet": "abcdefghijklmnopqrstuvwxyzçë'",
+    "neighbourRows": "qwertyuiopç asdfghjklë zxcvbnm",
+    "layoutRows": "qwertyuiopç asdfghjklë zxcvbnm",
+    "wideSlots": 11,
+    "singles": "eie",
+    "apostrophe": true,
+    "alts": {},
+    "capitalStarters": [
+      "Të",
+      "Në",
+      "Do"
+    ],
+    "lowerStarters": [
+      "të",
+      "në",
+      "do"
+    ],
+    "returnTitles": [
+      "Shko",
+      "Kërko",
+      "Dërgo",
+      "U krye",
+      "Tjetër",
+      "Bashkohu",
+      "Itinerari"
+    ],
+    "paste": "Ngjit"
+  },
+  "files": [
+    {
+      "name": "sq_50k.txt",
+      "sha256": "8bd9ef83a5029f4c31cb6ae35ed5625d79ebd8e53d91569b1371c6aa325b8da0",
+      "size": 557998
+    }
+  ]
+}

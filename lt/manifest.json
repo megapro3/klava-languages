@@ -1,0 +1,68 @@
+{
+  "code": "lt",
+  "version": 4,
+  "spec": {
+    "label": "LIT",
+    "name": "Lietuvių",
+    "abc": "ABC",
+    "currency": "€",
+    "alphabet": "abcdefghijklmnopqrstuvwxyząčęėįšųūž",
+    "neighbourRows": "qwertyuiop asdfghjkl zxcvbnm",
+    "layoutRows": "qwertyuiop asdfghjkl zxcvbnm",
+    "wideSlots": 10,
+    "singles": "įoš",
+    "apostrophe": false,
+    "alts": {
+      "a": [
+        "ą"
+      ],
+      "c": [
+        "č"
+      ],
+      "e": [
+        "ę",
+        "ė"
+      ],
+      "i": [
+        "į"
+      ],
+      "s": [
+        "š"
+      ],
+      "u": [
+        "ų",
+        "ū"
+      ],
+      "z": [
+        "ž"
+      ]
+    },
+    "capitalStarters": [
+      "Ir",
+      "Aš",
+      "Tai"
+    ],
+    "lowerStarters": [
+      "ir",
+      "aš",
+      "tai"
+    ],
+    "returnTitles": [
+      "Eiti",
+      "Ieškoti",
+      "Siųsti",
+      "Atlikta",
+      "Kitas",
+      "Prisijungti",
+      "Maršrutas"
+    ],
+    "paste": "Įklijuoti"
+  },
+  "files": [
+    {
+      "name": "lt_50k.txt",
+      "sha256": "7eeba0df078b69e99fb0541057aa16c9a075a45f00ebbde334d135413099b17f",
+      "size": 607946
+    }
+  ]
+}

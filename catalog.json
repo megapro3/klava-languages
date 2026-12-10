@@ -1,10 +1,40 @@
 {
   "packs": [
     {
+      "code": "af",
+      "name": "Afrikaans",
+      "version": 4,
+      "size": 191171
+    },
+    {
       "code": "ar",
       "name": "العربية",
       "version": 1,
       "size": 716639
+    },
+    {
+      "code": "az",
+      "name": "Azərbaycanca",
+      "version": 4,
+      "size": 651807
+    },
+    {
+      "code": "ba",
+      "name": "Башҡортса",
+      "version": 4,
+      "size": 993969
+    },
+    {
+      "code": "be",
+      "name": "Беларуская",
+      "version": 4,
+      "size": 980950
+    },
+    {
+      "code": "bg",
+      "name": "Български",
+      "version": 4,
+      "size": 979975
     },
     {
       "code": "bn",
@@ -13,10 +43,82 @@
       "size": 1052003
     },
     {
+      "code": "br",
+      "name": "Brezhoneg",
+      "version": 4,
+      "size": 69113
+    },
+    {
+      "code": "bs",
+      "name": "Bosanski",
+      "version": 4,
+      "size": 604042
+    },
+    {
+      "code": "bua",
+      "name": "Буряад",
+      "version": 4,
+      "size": 582950
+    },
+    {
+      "code": "ca",
+      "name": "Català",
+      "version": 4,
+      "size": 447669
+    },
+    {
+      "code": "ce",
+      "name": "Нохчийн",
+      "version": 4,
+      "size": 624182
+    },
+    {
+      "code": "co",
+      "name": "Corsu",
+      "version": 4,
+      "size": 302086
+    },
+    {
+      "code": "cs",
+      "name": "Čeština",
+      "version": 4,
+      "size": 651767
+    },
+    {
+      "code": "cv",
+      "name": "Чӑвашла",
+      "version": 4,
+      "size": 299346
+    },
+    {
+      "code": "cy",
+      "name": "Cymraeg",
+      "version": 4,
+      "size": 444237
+    },
+    {
+      "code": "da",
+      "name": "Dansk",
+      "version": 4,
+      "size": 608925
+    },
+    {
       "code": "de",
       "name": "Deutsch",
       "version": 1,
       "size": 654876
+    },
+    {
+      "code": "el",
+      "name": "Ελληνικά",
+      "version": 4,
+      "size": 979503
+    },
+    {
+      "code": "eo",
+      "name": "Esperanto",
+      "version": 4,
+      "size": 173071
     },
     {
       "code": "es",
@@ -25,10 +127,34 @@
       "size": 653966
     },
     {
+      "code": "et",
+      "name": "Eesti",
+      "version": 4,
+      "size": 616363
+    },
+    {
+      "code": "eu",
+      "name": "Euskara",
+      "version": 4,
+      "size": 585704
+    },
+    {
       "code": "fa",
       "name": "فارسی",
       "version": 1,
       "size": 576957
+    },
+    {
+      "code": "fi",
+      "name": "Suomi",
+      "version": 4,
+      "size": 687077
+    },
+    {
+      "code": "fo",
+      "name": "Føroyskt",
+      "version": 4,
+      "size": 243534
     },
     {
       "code": "fr",
@@ -37,10 +163,58 @@
       "size": 606659
     },
     {
+      "code": "fy",
+      "name": "Frysk",
+      "version": 4,
+      "size": 537119
+    },
+    {
+      "code": "ga",
+      "name": "Gaeilge",
+      "version": 4,
+      "size": 240691
+    },
+    {
+      "code": "gl",
+      "name": "Galego",
+      "version": 4,
+      "size": 480725
+    },
+    {
+      "code": "gu",
+      "name": "ગુજરાતી",
+      "version": 4,
+      "size": 1191792
+    },
+    {
+      "code": "ha",
+      "name": "Hausa",
+      "version": 4,
+      "size": 149661
+    },
+    {
+      "code": "he",
+      "name": "עברית",
+      "version": 4,
+      "size": 778635
+    },
+    {
       "code": "hi",
       "name": "हिन्दी",
       "version": 1,
       "size": 404120
+    },
+    {
+      "code": "hr",
+      "name": "Hrvatski",
+      "version": 4,
+      "size": 626767
+    },
+    {
+      "code": "hu",
+      "name": "Magyar",
+      "version": 4,
+      "size": 689266
     },
     {
       "code": "hy",
@@ -55,10 +229,28 @@
       "size": 549757
     },
     {
+      "code": "ig",
+      "name": "Igbo",
+      "version": 4,
+      "size": 174502
+    },
+    {
+      "code": "is",
+      "name": "Íslenska",
+      "version": 4,
+      "size": 547538
+    },
+    {
       "code": "it",
       "name": "Italiano",
       "version": 1,
       "size": 646773
+    },
+    {
+      "code": "ka",
+      "name": "ქართული",
+      "version": 4,
+      "size": 1461152
     },
     {
       "code": "kk",
@@ -67,10 +259,58 @@
       "size": 80546
     },
     {
+      "code": "kn",
+      "name": "ಕನ್ನಡ",
+      "version": 4,
+      "size": 1465093
+    },
+    {
       "code": "ko",
       "name": "한국어",
       "version": 2,
       "size": 687951
+    },
+    {
+      "code": "kv",
+      "name": "Коми",
+      "version": 4,
+      "size": 396451
+    },
+    {
+      "code": "ky",
+      "name": "Кыргызча",
+      "version": 4,
+      "size": 1002721
+    },
+    {
+      "code": "lb",
+      "name": "Lëtzebuergesch",
+      "version": 4,
+      "size": 590944
+    },
+    {
+      "code": "lt",
+      "name": "Lietuvių",
+      "version": 4,
+      "size": 607946
+    },
+    {
+      "code": "lv",
+      "name": "Latviešu",
+      "version": 4,
+      "size": 573138
+    },
+    {
+      "code": "mhr",
+      "name": "Олык марий",
+      "version": 4,
+      "size": 375872
+    },
+    {
+      "code": "mk",
+      "name": "Македонски",
+      "version": 4,
+      "size": 923966
     },
     {
       "code": "ml",
@@ -79,10 +319,82 @@
       "size": 1439898
     },
     {
+      "code": "mn",
+      "name": "Монгол",
+      "version": 4,
+      "size": 947332
+    },
+    {
+      "code": "mr",
+      "name": "मराठी",
+      "version": 4,
+      "size": 1292054
+    },
+    {
       "code": "ms",
       "name": "Bahasa Melayu",
       "version": 1,
       "size": 544268
+    },
+    {
+      "code": "mt",
+      "name": "Malti",
+      "version": 4,
+      "size": 237898
+    },
+    {
+      "code": "myv",
+      "name": "Эрзянь",
+      "version": 4,
+      "size": 492741
+    },
+    {
+      "code": "ne",
+      "name": "नेपाली",
+      "version": 4,
+      "size": 1230449
+    },
+    {
+      "code": "nl",
+      "name": "Nederlands",
+      "version": 4,
+      "size": 640528
+    },
+    {
+      "code": "no",
+      "name": "Norsk",
+      "version": 4,
+      "size": 592835
+    },
+    {
+      "code": "oc",
+      "name": "Occitan",
+      "version": 4,
+      "size": 561720
+    },
+    {
+      "code": "om",
+      "name": "Oromoo",
+      "version": 4,
+      "size": 325709
+    },
+    {
+      "code": "or",
+      "name": "ଓଡ଼ିଆ",
+      "version": 4,
+      "size": 1164149
+    },
+    {
+      "code": "os",
+      "name": "Ирон",
+      "version": 4,
+      "size": 448276
+    },
+    {
+      "code": "pa",
+      "name": "ਪੰਜਾਬੀ",
+      "version": 4,
+      "size": 786923
     },
     {
       "code": "pl",
@@ -91,16 +403,76 @@
       "size": 672916
     },
     {
+      "code": "ps",
+      "name": "پښتو",
+      "version": 1,
+      "size": 339122
+    },
+    {
       "code": "pt",
       "name": "Português",
       "version": 1,
       "size": 565263
     },
     {
+      "code": "rm",
+      "name": "Rumantsch",
+      "version": 4,
+      "size": 230625
+    },
+    {
+      "code": "ro",
+      "name": "Română",
+      "version": 4,
+      "size": 604313
+    },
+    {
       "code": "ru",
       "name": "Русский",
       "version": 1,
       "size": 3577409
+    },
+    {
+      "code": "rw",
+      "name": "Kinyarwanda",
+      "version": 4,
+      "size": 309949
+    },
+    {
+      "code": "sah",
+      "name": "Сахалыы",
+      "version": 4,
+      "size": 1017517
+    },
+    {
+      "code": "sc",
+      "name": "Sardu",
+      "version": 4,
+      "size": 394623
+    },
+    {
+      "code": "sk",
+      "name": "Slovenčina",
+      "version": 4,
+      "size": 616001
+    },
+    {
+      "code": "sl",
+      "name": "Slovenščina",
+      "version": 4,
+      "size": 616768
+    },
+    {
+      "code": "so",
+      "name": "Soomaali",
+      "version": 4,
+      "size": 310808
+    },
+    {
+      "code": "sq",
+      "name": "Shqip",
+      "version": 4,
+      "size": 557998
     },
     {
       "code": "sr",
@@ -115,6 +487,18 @@
       "size": 879923
     },
     {
+      "code": "sv",
+      "name": "Svenska",
+      "version": 4,
+      "size": 616876
+    },
+    {
+      "code": "sw",
+      "name": "Kiswahili",
+      "version": 4,
+      "size": 496322
+    },
+    {
       "code": "ta",
       "name": "தமிழ்",
       "version": 2,
@@ -127,10 +511,22 @@
       "size": 293970
     },
     {
+      "code": "tg",
+      "name": "Тоҷикӣ",
+      "version": 4,
+      "size": 919037
+    },
+    {
       "code": "th",
       "name": "ไทย",
       "version": 1,
       "size": 912929
+    },
+    {
+      "code": "tk",
+      "name": "Türkmençe",
+      "version": 4,
+      "size": 299745
     },
     {
       "code": "tl",
@@ -145,6 +541,12 @@
       "size": 702343
     },
     {
+      "code": "tt",
+      "name": "Татарча",
+      "version": 4,
+      "size": 896146
+    },
+    {
       "code": "uk",
       "name": "Українська",
       "version": 2,
@@ -157,10 +559,22 @@
       "size": 112136
     },
     {
+      "code": "uz",
+      "name": "Oʻzbekcha",
+      "version": 4,
+      "size": 610055
+    },
+    {
       "code": "vi",
       "name": "Tiếng Việt",
       "version": 1,
       "size": 410344
+    },
+    {
+      "code": "yo",
+      "name": "Yorùbá",
+      "version": 4,
+      "size": 176714
     },
     {
       "code": "yue",

@@ -1,0 +1,58 @@
+{
+  "code": "fy",
+  "version": 4,
+  "spec": {
+    "label": "FRY",
+    "name": "Frysk",
+    "abc": "ABC",
+    "currency": "€",
+    "alphabet": "abcdefghijklmnopqrstuvwxyzâêéôûú'",
+    "neighbourRows": "qwertyuiop asdfghjkl zxcvbnm",
+    "layoutRows": "qwertyuiop asdfghjkl zxcvbnm",
+    "wideSlots": 10,
+    "singles": "",
+    "apostrophe": true,
+    "alts": {
+      "a": [
+        "â"
+      ],
+      "e": [
+        "ê",
+        "é"
+      ],
+      "o": [
+        "ô"
+      ],
+      "u": [
+        "û",
+        "ú"
+      ]
+    },
+    "capitalStarters": [
+      "De",
+      "Fan",
+      "It"
+    ],
+    "lowerStarters": [
+      "de",
+      "fan",
+      "it"
+    ],
+    "returnTitles": [
+      "Go",
+      "Search",
+      "Send",
+      "Done",
+      "Next",
+      "Join",
+      "Route"
+    ]
+  },
+  "files": [
+    {
+      "name": "fy_50k.txt",
+      "sha256": "de392e704ccc172fb68d406e86be5e58cffcc22f0984751336c65be18d9908cb",
+      "size": 537119
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "code": "ka",
+  "version": 4,
+  "spec": {
+    "label": "ქარ",
+    "name": "ქართული",
+    "abc": "აბგ",
+    "currency": "₾",
+    "alphabet": "აბგდევზთიკლმნოპჟრსტუფქღყშჩცძწჭხჯჰ",
+    "neighbourRows": "ქწერტყუიოპ ასდფგჰჯკლ ზხცვბნმ",
+    "layoutRows": "ქწერტყუიოპ ასდფგჰჯკლ ზხცვბნმ",
+    "wideSlots": 10,
+    "singles": "",
+    "apostrophe": false,
+    "alts": {},
+    "capitalStarters": [
+      "და",
+      "იყო",
+      "წლის"
+    ],
+    "lowerStarters": [
+      "და",
+      "იყო",
+      "წლის"
+    ],
+    "returnTitles": [
+      "გადასვლა",
+      "ძიება",
+      "გაგზავნა",
+      "მზადაა",
+      "შემდეგი",
+      "შეერთება",
+      "მარშრუტი"
+    ],
+    "paste": "ჩასმა",
+    "shiftRows": "ქჭეღთყუიოპ აშდფგჰჟკლ ძხჩვბნმ"
+  },
+  "files": [
+    {
+      "name": "ka_50k.txt",
+      "sha256": "9cb5c2ff57342f1df8b1843cd23857edced921b6c233c720fe7e47bc1545de2f",
+      "size": 1461152
+    }
+  ]
+}

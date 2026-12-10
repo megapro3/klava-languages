@@ -1,0 +1,44 @@
+{
+  "code": "hr",
+  "version": 4,
+  "spec": {
+    "label": "HRV",
+    "name": "Hrvatski",
+    "abc": "ABC",
+    "currency": "€",
+    "alphabet": "abcdefghijklmnopqrstuvwxyzšđčćž",
+    "neighbourRows": "qwertzuiopšđ asdfghjklčćž yxcvbnm",
+    "layoutRows": "qwertzuiopšđ asdfghjklčćž yxcvbnm",
+    "wideSlots": 12,
+    "singles": "aiuosk",
+    "apostrophe": false,
+    "alts": {},
+    "capitalStarters": [
+      "Je",
+      "Da",
+      "Ne"
+    ],
+    "lowerStarters": [
+      "je",
+      "da",
+      "ne"
+    ],
+    "returnTitles": [
+      "Idi",
+      "Traži",
+      "Pošalji",
+      "Gotovo",
+      "Dalje",
+      "Pridruži se",
+      "Ruta"
+    ],
+    "paste": "Zalijepi"
+  },
+  "files": [
+    {
+      "name": "hr_50k.txt",
+      "sha256": "85740efc457fe2f1b0b0ce82aeeb9636cd6c12cf54262c14ab90894e649e9fd7",
+      "size": 626767
+    }
+  ]
+}

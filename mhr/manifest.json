@@ -1,0 +1,51 @@
+{
+  "code": "mhr",
+  "version": 4,
+  "spec": {
+    "label": "МАР",
+    "name": "Олык марий",
+    "abc": "АБВ",
+    "currency": "₽",
+    "alphabet": "абвгдежзийклмнопрстуфхцчшщъыьэюяёӓҥӧӱ",
+    "neighbourRows": "йцукенгшщзх фывапролджэ ячсмитьбю",
+    "layoutRows": "йцукенгшщзх фывапролджэ ячсмитьбю",
+    "wideSlots": 11,
+    "singles": "",
+    "apostrophe": false,
+    "alts": {
+      "е": [
+        "ё"
+      ],
+      "ь": [
+        "ъ"
+      ]
+    },
+    "capitalStarters": [
+      "Да",
+      "Дене",
+      "Марий"
+    ],
+    "lowerStarters": [
+      "да",
+      "дене",
+      "марий"
+    ],
+    "returnTitles": [
+      "Go",
+      "Search",
+      "Send",
+      "Done",
+      "Next",
+      "Join",
+      "Route"
+    ],
+    "topRow": "ӓҥӧӱ"
+  },
+  "files": [
+    {
+      "name": "mhr_50k.txt",
+      "sha256": "75b643b97f414708960ecdab5d72517b6895bb87c8555557ed5573e23a3fe27c",
+      "size": 375872
+    }
+  ]
+}

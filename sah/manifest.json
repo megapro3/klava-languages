@@ -1,0 +1,51 @@
+{
+  "code": "sah",
+  "version": 4,
+  "spec": {
+    "label": "САХ",
+    "name": "Сахалыы",
+    "abc": "АБВ",
+    "currency": "₽",
+    "alphabet": "абвгдежзийклмнопрстуфхцчшщъыьэюяёҕҥөһү",
+    "neighbourRows": "йцукенгшщзх фывапролджэ ячсмитьбю",
+    "layoutRows": "йцукенгшщзх фывапролджэ ячсмитьбю",
+    "wideSlots": 11,
+    "singles": "",
+    "apostrophe": false,
+    "alts": {
+      "е": [
+        "ё"
+      ],
+      "ь": [
+        "ъ"
+      ]
+    },
+    "capitalStarters": [
+      "Диэн",
+      "Уонна",
+      "Киһи"
+    ],
+    "lowerStarters": [
+      "диэн",
+      "уонна",
+      "киһи"
+    ],
+    "returnTitles": [
+      "Go",
+      "Search",
+      "Send",
+      "Done",
+      "Next",
+      "Join",
+      "Route"
+    ],
+    "topRow": "ҕҥөһү"
+  },
+  "files": [
+    {
+      "name": "sah_50k.txt",
+      "sha256": "cb410e66c61033fe404f81e91d306fc07ce5677fb6de318c27d97593d46ee1d6",
+      "size": 1017517
+    }
+  ]
+}

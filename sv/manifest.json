@@ -1,0 +1,51 @@
+{
+  "code": "sv",
+  "version": 4,
+  "spec": {
+    "label": "SWE",
+    "name": "Svenska",
+    "abc": "ABC",
+    "currency": "$",
+    "alphabet": "abcdefghijklmnopqrstuvwxyzåöäéá",
+    "neighbourRows": "qwertyuiopå asdfghjklöä zxcvbnm",
+    "layoutRows": "qwertyuiopå asdfghjklöä zxcvbnm",
+    "wideSlots": 11,
+    "singles": "iåö",
+    "apostrophe": false,
+    "alts": {
+      "e": [
+        "é"
+      ],
+      "a": [
+        "á"
+      ]
+    },
+    "capitalStarters": [
+      "Jag",
+      "Det",
+      "Är"
+    ],
+    "lowerStarters": [
+      "jag",
+      "det",
+      "är"
+    ],
+    "returnTitles": [
+      "Kör",
+      "Sök",
+      "Skicka",
+      "Klar",
+      "Nästa",
+      "Anslut",
+      "Rutt"
+    ],
+    "paste": "Klistra in"
+  },
+  "files": [
+    {
+      "name": "sv_50k.txt",
+      "sha256": "d7b4bdfc5155934b55dff11bcd84666da8381eaad6d651f7d015f3cc56d55d7a",
+      "size": 616876
+    }
+  ]
+}

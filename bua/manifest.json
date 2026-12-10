@@ -1,0 +1,51 @@
+{
+  "code": "bua",
+  "version": 4,
+  "spec": {
+    "label": "БУР",
+    "name": "Буряад",
+    "abc": "АБВ",
+    "currency": "₽",
+    "alphabet": "абвгдежзийклмнопрстуфхцчшщъыьэюяёөүһ",
+    "neighbourRows": "йцукенгшщзх фывапролджэ ячсмитьбю",
+    "layoutRows": "йцукенгшщзх фывапролджэ ячсмитьбю",
+    "wideSlots": 11,
+    "singles": "",
+    "apostrophe": false,
+    "alts": {
+      "е": [
+        "ё"
+      ],
+      "ь": [
+        "ъ"
+      ]
+    },
+    "capitalStarters": [
+      "Юм",
+      "Байна",
+      "Болон"
+    ],
+    "lowerStarters": [
+      "юм",
+      "байна",
+      "болон"
+    ],
+    "returnTitles": [
+      "Go",
+      "Search",
+      "Send",
+      "Done",
+      "Next",
+      "Join",
+      "Route"
+    ],
+    "topRow": "өүһ"
+  },
+  "files": [
+    {
+      "name": "bua_50k.txt",
+      "sha256": "1a21f54a8a276a0ade31331268d0d6497d62404de09f75a3d2100fcae71a4df1",
+      "size": 582950
+    }
+  ]
+}

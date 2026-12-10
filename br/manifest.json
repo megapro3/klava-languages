@@ -1,0 +1,58 @@
+{
+  "code": "br",
+  "version": 4,
+  "spec": {
+    "label": "BRE",
+    "name": "Brezhoneg",
+    "abc": "ABC",
+    "currency": "€",
+    "alphabet": "abcdefghijklmnopqrstuvwxyzêéñùüâ'",
+    "neighbourRows": "azertyuiop qsdfghjklm wxcvbn",
+    "layoutRows": "azertyuiop qsdfghjklm wxcvbn",
+    "wideSlots": 10,
+    "singles": "ae",
+    "apostrophe": true,
+    "alts": {
+      "e": [
+        "ê",
+        "é"
+      ],
+      "n": [
+        "ñ"
+      ],
+      "u": [
+        "ù",
+        "ü"
+      ],
+      "a": [
+        "â"
+      ]
+    },
+    "capitalStarters": [
+      "Ar",
+      "Eo",
+      "Ket"
+    ],
+    "lowerStarters": [
+      "ar",
+      "eo",
+      "ket"
+    ],
+    "returnTitles": [
+      "Go",
+      "Search",
+      "Send",
+      "Done",
+      "Next",
+      "Join",
+      "Route"
+    ]
+  },
+  "files": [
+    {
+      "name": "br_50k.txt",
+      "sha256": "a65de01e9fb941ccef7f3a0583024bb47e5c36889e7845ba660ba7fb3ee09ca0",
+      "size": 69113
+    }
+  ]
+}

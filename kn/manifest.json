@@ -1,0 +1,53 @@
+{
+  "code": "kn",
+  "version": 4,
+  "spec": {
+    "label": "ಕನ್",
+    "name": "ಕನ್ನಡ",
+    "abc": "ಕಖಗ",
+    "currency": "₹",
+    "alphabet": "ಁಂಃಅಆಇಈಉಊಎಏಐಒಓಔಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಱಲಳವಶಷಸಹ಼ಾಿೀುೂೃೆೇೈೊೋೌ್",
+    "neighbourRows": "ೌೈಾೀೂಬಹಗದಜಡ಼ ೋೇ್ಿುಪರಕತಚಟ ಂಮನವಲಸಯ",
+    "layoutRows": "ೌೈಾೀೂಬಹಗದಜಡ಼ ೋೇ್ಿುಪರಕತಚಟ ಂಮನವಲಸಯ",
+    "wideSlots": 12,
+    "singles": "",
+    "apostrophe": false,
+    "alts": {
+      "್": [
+        "ೆ",
+        "ೊ",
+        "ಎ",
+        "ಒ",
+        "ೃ",
+        "ಃ"
+      ]
+    },
+    "capitalStarters": [
+      "ಮತ್ತು",
+      "ಒಂದು",
+      "ಎಂದು"
+    ],
+    "lowerStarters": [
+      "ಮತ್ತು",
+      "ಒಂದು",
+      "ಎಂದು"
+    ],
+    "returnTitles": [
+      "Go",
+      "Search",
+      "Send",
+      "Done",
+      "Next",
+      "Join",
+      "Route"
+    ],
+    "shiftRows": "ಔಐಆಈಊಭಙಘಧಝಢಞ ಓಏಅಇಉಫಱಖಥಛಠ ಁಣನವಳಶಷ"
+  },
+  "files": [
+    {
+      "name": "kn_50k.txt",
+      "sha256": "64d24fa395692bcb053325e3e374c5881f4420d77c1817645415ae7cbfeda8f4",
+      "size": 1465093
+    }
+  ]
+}

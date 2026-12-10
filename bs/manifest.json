@@ -1,0 +1,44 @@
+{
+  "code": "bs",
+  "version": 4,
+  "spec": {
+    "label": "BOS",
+    "name": "Bosanski",
+    "abc": "ABC",
+    "currency": "€",
+    "alphabet": "abcdefghijklmnopqrstuvwxyzšđčćž",
+    "neighbourRows": "qwertzuiopšđ asdfghjklčćž yxcvbnm",
+    "layoutRows": "qwertzuiopšđ asdfghjklčćž yxcvbnm",
+    "wideSlots": 12,
+    "singles": "aiuosk",
+    "apostrophe": false,
+    "alts": {},
+    "capitalStarters": [
+      "Da",
+      "Je",
+      "Ne"
+    ],
+    "lowerStarters": [
+      "da",
+      "je",
+      "ne"
+    ],
+    "returnTitles": [
+      "Idi",
+      "Traži",
+      "Pošalji",
+      "Gotovo",
+      "Dalje",
+      "Pridruži se",
+      "Ruta"
+    ],
+    "paste": "Zalijepi"
+  },
+  "files": [
+    {
+      "name": "bs_50k.txt",
+      "sha256": "4aa124922542285b48a1321feb37f5857753628a987a7d77d5310d4b51001bcc",
+      "size": 604042
+    }
+  ]
+}

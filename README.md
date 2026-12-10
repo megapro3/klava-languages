@@ -5,3 +5,5 @@ Language packs for the Klava iOS keyboard (downloaded from inside the app).
 Word lists are derived from [FrequencyWords](https://github.com/hermitdave/FrequencyWords) by Hermit Dave (OpenSubtitles), licensed CC BY-SA 4.0; the packs are shared under the same licence.
 
 The Cantonese (yue) dictionary is derived from [rime-cantonese](https://github.com/rime/rime-cantonese) by CanCLID, licensed CC BY 4.0.
+
+Dictionaries for the languages listed in `scripts/more_langs.py` of the app that come from Wikipedia and web corpora (cv, tt, ba, ka, sw and others) are derived from the [Leipzig Corpora Collection](https://wortschatz.uni-leipzig.de/en/download) (CC BY 4.0): D. Goldhahn, T. Eckart, U. Quasthoff, Building Large Monolingual Dictionaries at the Leipzig Corpora Collection, LREC 2012. The lists were filtered by alphabet and normalised.

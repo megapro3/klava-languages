@@ -1,0 +1,50 @@
+{
+  "code": "myv",
+  "version": 4,
+  "spec": {
+    "label": "ЭРЗ",
+    "name": "Эрзянь",
+    "abc": "АБВ",
+    "currency": "₽",
+    "alphabet": "абвгдежзийклмнопрстуфхцчшщъыьэюяё",
+    "neighbourRows": "йцукенгшщзх фывапролджэ ячсмитьбю",
+    "layoutRows": "йцукенгшщзх фывапролджэ ячсмитьбю",
+    "wideSlots": 11,
+    "singles": "",
+    "apostrophe": false,
+    "alts": {
+      "е": [
+        "ё"
+      ],
+      "ь": [
+        "ъ"
+      ]
+    },
+    "capitalStarters": [
+      "Ды",
+      "Те",
+      "Ульнесь"
+    ],
+    "lowerStarters": [
+      "ды",
+      "те",
+      "ульнесь"
+    ],
+    "returnTitles": [
+      "Go",
+      "Search",
+      "Send",
+      "Done",
+      "Next",
+      "Join",
+      "Route"
+    ]
+  },
+  "files": [
+    {
+      "name": "myv_50k.txt",
+      "sha256": "448782a9cc51f8b433a643bd50f89150640549b8281de5c070084a3b5f532564",
+      "size": 492741
+    }
+  ]
+}

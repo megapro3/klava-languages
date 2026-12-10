@@ -1,0 +1,51 @@
+{
+  "code": "ky",
+  "version": 4,
+  "spec": {
+    "label": "КЫР",
+    "name": "Кыргызча",
+    "abc": "АБВ",
+    "currency": "$",
+    "alphabet": "абвгдежзийклмнопрстуфхцчшщъыьэюяёңөү",
+    "neighbourRows": "йцукенгшщзх фывапролджэ ячсмитьбю",
+    "layoutRows": "йцукенгшщзх фывапролджэ ячсмитьбю",
+    "wideSlots": 11,
+    "singles": "",
+    "apostrophe": false,
+    "alts": {
+      "е": [
+        "ё"
+      ],
+      "ь": [
+        "ъ"
+      ]
+    },
+    "capitalStarters": [
+      "Жана",
+      "Менен",
+      "Бир"
+    ],
+    "lowerStarters": [
+      "жана",
+      "менен",
+      "бир"
+    ],
+    "returnTitles": [
+      "Go",
+      "Search",
+      "Send",
+      "Done",
+      "Next",
+      "Join",
+      "Route"
+    ],
+    "topRow": "ңөү"
+  },
+  "files": [
+    {
+      "name": "ky_50k.txt",
+      "sha256": "92ca62a47630a3e70da745bd8d48a3f9495c47cf4deef8b4af3826fb7fe39c5a",
+      "size": 1002721
+    }
+  ]
+}

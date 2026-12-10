@@ -1,0 +1,53 @@
+{
+  "code": "yo",
+  "version": 4,
+  "spec": {
+    "label": "YOR",
+    "name": "Yorùbá",
+    "abc": "ABC",
+    "currency": "₦",
+    "alphabet": "abcdefghijklmnopqrstuvwxyzẹọṣ",
+    "neighbourRows": "qwertyuiop asdfghjkl zxcvbnm",
+    "layoutRows": "qwertyuiop asdfghjkl zxcvbnm",
+    "wideSlots": 10,
+    "singles": "aoió",
+    "apostrophe": false,
+    "alts": {
+      "e": [
+        "ẹ"
+      ],
+      "o": [
+        "ọ"
+      ],
+      "s": [
+        "ṣ"
+      ]
+    },
+    "capitalStarters": [
+      "Ni",
+      "Ti",
+      "Awọn"
+    ],
+    "lowerStarters": [
+      "ni",
+      "ti",
+      "awọn"
+    ],
+    "returnTitles": [
+      "Go",
+      "Search",
+      "Send",
+      "Done",
+      "Next",
+      "Join",
+      "Route"
+    ]
+  },
+  "files": [
+    {
+      "name": "yo_50k.txt",
+      "sha256": "9de91273acea48854e97654004566243baad7bc189c56312372884d2da29815c",
+      "size": 176714
+    }
+  ]
+}

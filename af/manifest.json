@@ -1,0 +1,66 @@
+{
+  "code": "af",
+  "version": 4,
+  "spec": {
+    "label": "AFR",
+    "name": "Afrikaans",
+    "abc": "ABC",
+    "currency": "$",
+    "alphabet": "abcdefghijklmnopqrstuvwxyzêëéèïîôöûüá'",
+    "neighbourRows": "qwertyuiop asdfghjkl zxcvbnm",
+    "layoutRows": "qwertyuiop asdfghjkl zxcvbnm",
+    "wideSlots": 10,
+    "singles": "",
+    "apostrophe": true,
+    "alts": {
+      "e": [
+        "ê",
+        "ë",
+        "é",
+        "è"
+      ],
+      "i": [
+        "ï",
+        "î"
+      ],
+      "o": [
+        "ô",
+        "ö"
+      ],
+      "u": [
+        "û",
+        "ü"
+      ],
+      "a": [
+        "á"
+      ]
+    },
+    "capitalStarters": [
+      "Die",
+      "Nie",
+      "Ek"
+    ],
+    "lowerStarters": [
+      "die",
+      "nie",
+      "ek"
+    ],
+    "returnTitles": [
+      "Gaan",
+      "Soek",
+      "Stuur",
+      "Klaar",
+      "Volgende",
+      "Sluit aan",
+      "Roete"
+    ],
+    "paste": "Plak"
+  },
+  "files": [
+    {
+      "name": "af_50k.txt",
+      "sha256": "71a9e69d8c0502dd5eef661451873f75d6a9494edd45214b68ca2cbb9c57c8e0",
+      "size": 191171
+    }
+  ]
+}

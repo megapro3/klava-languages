@@ -1,0 +1,56 @@
+{
+  "code": "ig",
+  "version": 4,
+  "spec": {
+    "label": "IBO",
+    "name": "Igbo",
+    "abc": "ABC",
+    "currency": "₦",
+    "alphabet": "abcdefghijklmnopqrstuvwxyzịọụṅ'",
+    "neighbourRows": "qwertyuiop asdfghjkl zxcvbnm",
+    "layoutRows": "qwertyuiop asdfghjkl zxcvbnm",
+    "wideSlots": 10,
+    "singles": "aoimn",
+    "apostrophe": true,
+    "alts": {
+      "i": [
+        "ị"
+      ],
+      "o": [
+        "ọ"
+      ],
+      "u": [
+        "ụ"
+      ],
+      "n": [
+        "ṅ"
+      ]
+    },
+    "capitalStarters": [
+      "Na",
+      "Nke",
+      "Ya"
+    ],
+    "lowerStarters": [
+      "na",
+      "nke",
+      "ya"
+    ],
+    "returnTitles": [
+      "Go",
+      "Search",
+      "Send",
+      "Done",
+      "Next",
+      "Join",
+      "Route"
+    ]
+  },
+  "files": [
+    {
+      "name": "ig_50k.txt",
+      "sha256": "1b49b94fbce39793d829967dab6aebb172fe42267b18ba1dbd62c3d4ceffad29",
+      "size": 174502
+    }
+  ]
+}

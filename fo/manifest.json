@@ -1,0 +1,59 @@
+{
+  "code": "fo",
+  "version": 4,
+  "spec": {
+    "label": "FAO",
+    "name": "Føroyskt",
+    "abc": "ABC",
+    "currency": "$",
+    "alphabet": "abcdefghijklmnopqrstuvwxyzåðæøáíóúý",
+    "neighbourRows": "qwertyuiopåð asdfghjklæø zxcvbnm",
+    "layoutRows": "qwertyuiopåð asdfghjklæø zxcvbnm",
+    "wideSlots": 12,
+    "singles": "áíó",
+    "apostrophe": false,
+    "alts": {
+      "a": [
+        "á"
+      ],
+      "i": [
+        "í"
+      ],
+      "o": [
+        "ó"
+      ],
+      "u": [
+        "ú"
+      ],
+      "y": [
+        "ý"
+      ]
+    },
+    "capitalStarters": [
+      "Og",
+      "At",
+      "Er"
+    ],
+    "lowerStarters": [
+      "og",
+      "at",
+      "er"
+    ],
+    "returnTitles": [
+      "Go",
+      "Search",
+      "Send",
+      "Done",
+      "Next",
+      "Join",
+      "Route"
+    ]
+  },
+  "files": [
+    {
+      "name": "fo_50k.txt",
+      "sha256": "2aedb55899192292954eb0b8b245658422d48ab1bf2bf5d72f20bbd2e302e39f",
+      "size": 243534
+    }
+  ]
+}

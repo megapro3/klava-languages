@@ -1,0 +1,62 @@
+{
+  "code": "is",
+  "version": 4,
+  "spec": {
+    "label": "ISL",
+    "name": "Íslenska",
+    "abc": "ABC",
+    "currency": "$",
+    "alphabet": "abcdefghijklmnopqrstuvwxyzðæöþáéíóúý",
+    "neighbourRows": "qwertyuiopð asdfghjklæö zxcvbnmþ",
+    "layoutRows": "qwertyuiopð asdfghjklæö zxcvbnmþ",
+    "wideSlots": 11,
+    "singles": "áíó",
+    "apostrophe": false,
+    "alts": {
+      "a": [
+        "á"
+      ],
+      "e": [
+        "é"
+      ],
+      "i": [
+        "í"
+      ],
+      "o": [
+        "ó"
+      ],
+      "u": [
+        "ú"
+      ],
+      "y": [
+        "ý"
+      ]
+    },
+    "capitalStarters": [
+      "Ég",
+      "Að",
+      "Er"
+    ],
+    "lowerStarters": [
+      "ég",
+      "að",
+      "er"
+    ],
+    "returnTitles": [
+      "Go",
+      "Search",
+      "Send",
+      "Done",
+      "Next",
+      "Join",
+      "Route"
+    ]
+  },
+  "files": [
+    {
+      "name": "is_50k.txt",
+      "sha256": "1ce631f81be6040e241942a4aa3023436bcaff3edc0f962b1528491cbd57249b",
+      "size": 547538
+    }
+  ]
+}

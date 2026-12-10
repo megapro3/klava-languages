@@ -1,0 +1,52 @@
+{
+  "code": "tt",
+  "version": 4,
+  "spec": {
+    "label": "ТАТ",
+    "name": "Татарча",
+    "abc": "АБВ",
+    "currency": "₽",
+    "alphabet": "абвгдежзийклмнопрстуфхцчшщъыьэюяёәөүҗңһ",
+    "neighbourRows": "йцукенгшщзх фывапролджэ ячсмитьбю",
+    "layoutRows": "йцукенгшщзх фывапролджэ ячсмитьбю",
+    "wideSlots": 11,
+    "singles": "уә",
+    "apostrophe": false,
+    "alts": {
+      "е": [
+        "ё"
+      ],
+      "ь": [
+        "ъ"
+      ]
+    },
+    "capitalStarters": [
+      "Һәм",
+      "Булып",
+      "Белән"
+    ],
+    "lowerStarters": [
+      "һәм",
+      "булып",
+      "белән"
+    ],
+    "returnTitles": [
+      "Go",
+      "Search",
+      "Send",
+      "Done",
+      "Next",
+      "Join",
+      "Route"
+    ],
+    "paste": "Вставить",
+    "topRow": "әөүҗңһ"
+  },
+  "files": [
+    {
+      "name": "tt_50k.txt",
+      "sha256": "aa78651a16c49b7e6a1fd58da04efa7bf1dd69ca991292785f61cb6ca04e4aac",
+      "size": 896146
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "code": "cy",
+  "version": 4,
+  "spec": {
+    "label": "CYM",
+    "name": "Cymraeg",
+    "abc": "ABC",
+    "currency": "$",
+    "alphabet": "abcdefghijklmnopqrstuvwxyzâêîôûŵŷ'",
+    "neighbourRows": "qwertyuiop asdfghjkl zxcvbnm",
+    "layoutRows": "qwertyuiop asdfghjkl zxcvbnm",
+    "wideSlots": 10,
+    "singles": "aoiy",
+    "apostrophe": true,
+    "alts": {
+      "a": [
+        "â"
+      ],
+      "e": [
+        "ê"
+      ],
+      "i": [
+        "î"
+      ],
+      "o": [
+        "ô"
+      ],
+      "u": [
+        "û"
+      ],
+      "w": [
+        "ŵ"
+      ],
+      "y": [
+        "ŷ"
+      ]
+    },
+    "capitalStarters": [
+      "Yn",
+      "Ei",
+      "Ar"
+    ],
+    "lowerStarters": [
+      "yn",
+      "ei",
+      "ar"
+    ],
+    "returnTitles": [
+      "Go",
+      "Search",
+      "Send",
+      "Done",
+      "Next",
+      "Join",
+      "Route"
+    ]
+  },
+  "files": [
+    {
+      "name": "cy_50k.txt",
+      "sha256": "4b02754aca4767a01f5e8368e2f7082fc24c47824df37b743ab6f2b2809ad195",
+      "size": 444237
+    }
+  ]
+}

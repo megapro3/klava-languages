@@ -1,0 +1,59 @@
+{
+  "code": "ga",
+  "version": 4,
+  "spec": {
+    "label": "GLE",
+    "name": "Gaeilge",
+    "abc": "ABC",
+    "currency": "€",
+    "alphabet": "abcdefghijklmnopqrstuvwxyzáéíóú'",
+    "neighbourRows": "qwertyuiop asdfghjkl zxcvbnm",
+    "layoutRows": "qwertyuiop asdfghjkl zxcvbnm",
+    "wideSlots": 10,
+    "singles": "aáió",
+    "apostrophe": true,
+    "alts": {
+      "a": [
+        "á"
+      ],
+      "e": [
+        "é"
+      ],
+      "i": [
+        "í"
+      ],
+      "o": [
+        "ó"
+      ],
+      "u": [
+        "ú"
+      ]
+    },
+    "capitalStarters": [
+      "An",
+      "Na",
+      "Agus"
+    ],
+    "lowerStarters": [
+      "an",
+      "na",
+      "agus"
+    ],
+    "returnTitles": [
+      "Go",
+      "Search",
+      "Send",
+      "Done",
+      "Next",
+      "Join",
+      "Route"
+    ]
+  },
+  "files": [
+    {
+      "name": "ga_50k.txt",
+      "sha256": "4b540a7975ca934d051d1afa9cf050d3457a70c1775c20094446423a5196af2a",
+      "size": 240691
+    }
+  ]
+}

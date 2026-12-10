@@ -1,0 +1,55 @@
+{
+  "code": "no",
+  "version": 4,
+  "spec": {
+    "label": "NOR",
+    "name": "Norsk",
+    "abc": "ABC",
+    "currency": "$",
+    "alphabet": "abcdefghijklmnopqrstuvwxyzåøæéóòà",
+    "neighbourRows": "qwertyuiopå asdfghjkløæ zxcvbnm",
+    "layoutRows": "qwertyuiopå asdfghjkløæ zxcvbnm",
+    "wideSlots": 11,
+    "singles": "iå",
+    "apostrophe": false,
+    "alts": {
+      "e": [
+        "é"
+      ],
+      "o": [
+        "ó",
+        "ò"
+      ],
+      "a": [
+        "à"
+      ]
+    },
+    "capitalStarters": [
+      "Jeg",
+      "Det",
+      "Er"
+    ],
+    "lowerStarters": [
+      "jeg",
+      "det",
+      "er"
+    ],
+    "returnTitles": [
+      "Gå",
+      "Søk",
+      "Send",
+      "Ferdig",
+      "Neste",
+      "Bli med",
+      "Rute"
+    ],
+    "paste": "Lim inn"
+  },
+  "files": [
+    {
+      "name": "no_50k.txt",
+      "sha256": "953292541333f03efb1fca780197182569fd7b3f6a0db4dbf0ed95fd0797e446",
+      "size": 592835
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "code": "or",
+  "version": 4,
+  "spec": {
+    "label": "ଓଡ଼",
+    "name": "ଓଡ଼ିଆ",
+    "abc": "କଖଗ",
+    "currency": "₹",
+    "alphabet": "ଁଂଃଅଆଇଈଉଊଋଏଐଓଔକଖଗଘଙଚଛଜଝଞଟଠଡଢଣତଥଦଧନପଫବଭମଯରଲଳଵଶଷସହ଼ାିୀୁୂୃେୈୋୌ୍ୟୱ",
+    "neighbourRows": "ୌୈାୀୂବହଗଦଜଡ଼ ୋେ୍ିୁପରକତଚଟ ଂମନଵଲସଯ",
+    "layoutRows": "ୌୈାୀୂବହଗଦଜଡ଼ ୋେ୍ିୁପରକତଚଟ ଂମନଵଲସଯ",
+    "wideSlots": 12,
+    "singles": "",
+    "apostrophe": false,
+    "alts": {
+      "୍": [
+        "ୟ",
+        "ୱ",
+        "ୃ",
+        "ଃ",
+        "ଋ"
+      ]
+    },
+    "capitalStarters": [
+      "ଏହି",
+      "ସେ",
+      "ଏକ"
+    ],
+    "lowerStarters": [
+      "ଏହି",
+      "ସେ",
+      "ଏକ"
+    ],
+    "returnTitles": [
+      "Go",
+      "Search",
+      "Send",
+      "Done",
+      "Next",
+      "Join",
+      "Route"
+    ],
+    "shiftRows": "ଔଐଆଈଊଭଙଘଧଝଢଞ ଓଏଅଇଉଫରଖଥଛଠ ଁଣନଵଳଶଷ"
+  },
+  "files": [
+    {
+      "name": "or_50k.txt",
+      "sha256": "fa65942f08922a92c2c56f668bf14e02fb15390e62e95af7faabd3b5ca91ed67",
+      "size": 1164149
+    }
+  ]
+}

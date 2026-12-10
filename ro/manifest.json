@@ -1,0 +1,58 @@
+{
+  "code": "ro",
+  "version": 4,
+  "spec": {
+    "label": "RON",
+    "name": "Română",
+    "abc": "ABC",
+    "currency": "€",
+    "alphabet": "abcdefghijklmnopqrstuvwxyzăâîșț",
+    "neighbourRows": "qwertyuiop asdfghjkl zxcvbnm",
+    "layoutRows": "qwertyuiop asdfghjkl zxcvbnm",
+    "wideSlots": 10,
+    "singles": "aoe",
+    "apostrophe": false,
+    "alts": {
+      "a": [
+        "ă",
+        "â"
+      ],
+      "i": [
+        "î"
+      ],
+      "s": [
+        "ș"
+      ],
+      "t": [
+        "ț"
+      ]
+    },
+    "capitalStarters": [
+      "De",
+      "Nu",
+      "Să"
+    ],
+    "lowerStarters": [
+      "de",
+      "nu",
+      "să"
+    ],
+    "returnTitles": [
+      "Accesați",
+      "Căutați",
+      "Trimiteți",
+      "Gata",
+      "Înainte",
+      "Participați",
+      "Traseu"
+    ],
+    "paste": "Lipiți"
+  },
+  "files": [
+    {
+      "name": "ro_50k.txt",
+      "sha256": "5886e3a472b19c8e36a30065c1dceef29c71b0961217a24f3c0c379b1b306a95",
+      "size": 604313
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "code": "tk",
+  "version": 4,
+  "spec": {
+    "label": "TUK",
+    "name": "Türkmençe",
+    "abc": "ABC",
+    "currency": "$",
+    "alphabet": "abcdefghijklmnopqrstuvwxyzäçňöşüýž",
+    "neighbourRows": "qwertyuiop asdfghjkl zxcvbnm",
+    "layoutRows": "qwertyuiop asdfghjkl zxcvbnm",
+    "wideSlots": 10,
+    "singles": "o",
+    "apostrophe": false,
+    "alts": {
+      "a": [
+        "ä"
+      ],
+      "c": [
+        "ç"
+      ],
+      "n": [
+        "ň"
+      ],
+      "o": [
+        "ö"
+      ],
+      "s": [
+        "ş"
+      ],
+      "u": [
+        "ü"
+      ],
+      "y": [
+        "ý"
+      ],
+      "z": [
+        "ž"
+      ]
+    },
+    "capitalStarters": [
+      "We",
+      "Bilen",
+      "Bu"
+    ],
+    "lowerStarters": [
+      "we",
+      "bilen",
+      "bu"
+    ],
+    "returnTitles": [
+      "Go",
+      "Search",
+      "Send",
+      "Done",
+      "Next",
+      "Join",
+      "Route"
+    ]
+  },
+  "files": [
+    {
+      "name": "tk_50k.txt",
+      "sha256": "16a1399fe5f07077c04d805355e7d31ae69521128bb5223be556d0b0bcd200d3",
+      "size": 299745
+    }
+  ]
+}

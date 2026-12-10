@@ -1,0 +1,52 @@
+{
+  "code": "cv",
+  "version": 4,
+  "spec": {
+    "label": "ЧӐВ",
+    "name": "Чӑвашла",
+    "abc": "АБВ",
+    "currency": "₽",
+    "alphabet": "абвгдежзийклмнопрстуфхцчшщъыьэюяёӑӗҫӳ",
+    "neighbourRows": "йцукенгшщзх фывапролджэ ячсмитьбю",
+    "layoutRows": "йцукенгшщзх фывапролджэ ячсмитьбю",
+    "wideSlots": 11,
+    "singles": "",
+    "apostrophe": false,
+    "alts": {
+      "е": [
+        "ё"
+      ],
+      "ь": [
+        "ъ"
+      ]
+    },
+    "capitalStarters": [
+      "Юханшыв",
+      "Тата",
+      "Кӗрет"
+    ],
+    "lowerStarters": [
+      "юханшыв",
+      "тата",
+      "кӗрет"
+    ],
+    "returnTitles": [
+      "Go",
+      "Search",
+      "Send",
+      "Done",
+      "Next",
+      "Join",
+      "Route"
+    ],
+    "paste": "Вставить",
+    "topRow": "ӑӗҫӳ"
+  },
+  "files": [
+    {
+      "name": "cv_50k.txt",
+      "sha256": "4ba4e803390ae46831f9ffffceb5a0797b9e35892eeff27765cf66b4b9660a00",
+      "size": 299346
+    }
+  ]
+}

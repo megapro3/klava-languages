@@ -1,0 +1,59 @@
+{
+  "code": "mt",
+  "version": 4,
+  "spec": {
+    "label": "MLT",
+    "name": "Malti",
+    "abc": "ABC",
+    "currency": "€",
+    "alphabet": "abcdefghijklmnopqrstuvwxyzġħċżàèìòù'",
+    "neighbourRows": "qwertyuiopġħ asdfghjklċż zxcvbnm",
+    "layoutRows": "qwertyuiopġħ asdfghjklċż zxcvbnm",
+    "wideSlots": 12,
+    "singles": "",
+    "apostrophe": true,
+    "alts": {
+      "a": [
+        "à"
+      ],
+      "e": [
+        "è"
+      ],
+      "i": [
+        "ì"
+      ],
+      "o": [
+        "ò"
+      ],
+      "u": [
+        "ù"
+      ]
+    },
+    "capitalStarters": [
+      "Il",
+      "Tal",
+      "Li"
+    ],
+    "lowerStarters": [
+      "il",
+      "tal",
+      "li"
+    ],
+    "returnTitles": [
+      "Go",
+      "Search",
+      "Send",
+      "Done",
+      "Next",
+      "Join",
+      "Route"
+    ]
+  },
+  "files": [
+    {
+      "name": "mt_50k.txt",
+      "sha256": "397f35f40e060e8a0ed778cdf1d64258fd6c027f7f03fa5cec163e922e7ab9d2",
+      "size": 237898
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "code": "az",
+  "version": 4,
+  "spec": {
+    "label": "AZE",
+    "name": "Azərbaycanca",
+    "abc": "ABC",
+    "currency": "₼",
+    "alphabet": "abcdefghijklmnopqrstuvwxyzüöğıəçş",
+    "neighbourRows": "qüertyuiopöğ asdfghjklıə zxcvbnmçş",
+    "layoutRows": "qüertyuiopöğ asdfghjklıə zxcvbnmçş",
+    "wideSlots": 12,
+    "singles": "o",
+    "apostrophe": false,
+    "alts": {},
+    "capitalStarters": [
+      "Və",
+      "Bu",
+      "Bir"
+    ],
+    "lowerStarters": [
+      "və",
+      "bu",
+      "bir"
+    ],
+    "returnTitles": [
+      "Go",
+      "Search",
+      "Send",
+      "Done",
+      "Next",
+      "Join",
+      "Route"
+    ]
+  },
+  "files": [
+    {
+      "name": "az_50k.txt",
+      "sha256": "934876910adbb9ecae749d027b65fd6e82caf0447c02a02f9699fc06832a81c4",
+      "size": 651807
+    }
+  ]
+}

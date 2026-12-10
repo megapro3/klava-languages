@@ -1,0 +1,60 @@
+{
+  "code": "co",
+  "version": 4,
+  "spec": {
+    "label": "COS",
+    "name": "Corsu",
+    "abc": "ABC",
+    "currency": "€",
+    "alphabet": "abcdefghijklmnopqrstuvwxyzàèéìòù'",
+    "neighbourRows": "qwertyuiop asdfghjkl zxcvbnm",
+    "layoutRows": "qwertyuiop asdfghjkl zxcvbnm",
+    "wideSlots": 10,
+    "singles": "aeo",
+    "apostrophe": true,
+    "alts": {
+      "a": [
+        "à"
+      ],
+      "e": [
+        "è",
+        "é"
+      ],
+      "i": [
+        "ì"
+      ],
+      "o": [
+        "ò"
+      ],
+      "u": [
+        "ù"
+      ]
+    },
+    "capitalStarters": [
+      "Di",
+      "In",
+      "Hè"
+    ],
+    "lowerStarters": [
+      "di",
+      "in",
+      "hè"
+    ],
+    "returnTitles": [
+      "Go",
+      "Search",
+      "Send",
+      "Done",
+      "Next",
+      "Join",
+      "Route"
+    ]
+  },
+  "files": [
+    {
+      "name": "co_50k.txt",
+      "sha256": "1f72b5993e9572abaa01fbfb94a66fb395abc79266eaa3c120dc18e42c748699",
+      "size": 302086
+    }
+  ]
+}

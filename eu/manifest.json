@@ -1,0 +1,48 @@
+{
+  "code": "eu",
+  "version": 4,
+  "spec": {
+    "label": "EUS",
+    "name": "Euskara",
+    "abc": "ABC",
+    "currency": "€",
+    "alphabet": "abcdefghijklmnopqrstuvwxyzñü",
+    "neighbourRows": "qwertyuiop asdfghjklñ zxcvbnm",
+    "layoutRows": "qwertyuiop asdfghjklñ zxcvbnm",
+    "wideSlots": 10,
+    "singles": "",
+    "apostrophe": false,
+    "alts": {
+      "u": [
+        "ü"
+      ]
+    },
+    "capitalStarters": [
+      "Ez",
+      "Da",
+      "Eta"
+    ],
+    "lowerStarters": [
+      "ez",
+      "da",
+      "eta"
+    ],
+    "returnTitles": [
+      "Joan",
+      "Bilatu",
+      "Bidali",
+      "Eginda",
+      "Hurrengoa",
+      "Elkartu",
+      "Ibilbidea"
+    ],
+    "paste": "Itsatsi"
+  },
+  "files": [
+    {
+      "name": "eu_50k.txt",
+      "sha256": "595a211466fa1e71c95f465df3a2a27274b1205b21c80e16f131cd3252c6da9d",
+      "size": 585704
+    }
+  ]
+}

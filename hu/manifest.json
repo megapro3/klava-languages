@@ -1,0 +1,56 @@
+{
+  "code": "hu",
+  "version": 4,
+  "spec": {
+    "label": "HUN",
+    "name": "Magyar",
+    "abc": "ABC",
+    "currency": "$",
+    "alphabet": "abcdefghijklmnopqrstuvwxyzőúéáűóöüí",
+    "neighbourRows": "qwertzuiopőú asdfghjkléáű yxcvbnm",
+    "layoutRows": "qwertzuiopőú asdfghjkléáű yxcvbnm",
+    "wideSlots": 12,
+    "singles": "aős",
+    "apostrophe": false,
+    "alts": {
+      "o": [
+        "ó",
+        "ö"
+      ],
+      "u": [
+        "ú",
+        "ü"
+      ],
+      "i": [
+        "í"
+      ]
+    },
+    "capitalStarters": [
+      "Nem",
+      "Az",
+      "Hogy"
+    ],
+    "lowerStarters": [
+      "nem",
+      "az",
+      "hogy"
+    ],
+    "returnTitles": [
+      "Ugrás",
+      "Keresés",
+      "Küldés",
+      "Kész",
+      "Tovább",
+      "Csatlakozás",
+      "Útvonal"
+    ],
+    "paste": "Beillesztés"
+  },
+  "files": [
+    {
+      "name": "hu_50k.txt",
+      "sha256": "82b077c0c1764b50cfdfdeb0c0b567dd631655eaf3a9ba28cc010ef6e6cb7bd9",
+      "size": 689266
+    }
+  ]
+}

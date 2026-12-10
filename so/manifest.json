@@ -1,0 +1,43 @@
+{
+  "code": "so",
+  "version": 4,
+  "spec": {
+    "label": "SOM",
+    "name": "Soomaali",
+    "abc": "ABC",
+    "currency": "$",
+    "alphabet": "abcdefghijklmnopqrstuvwxyz'",
+    "neighbourRows": "qwertyuiop asdfghjkl zxcvbnm",
+    "layoutRows": "qwertyuiop asdfghjkl zxcvbnm",
+    "wideSlots": 10,
+    "singles": "",
+    "apostrophe": true,
+    "alts": {},
+    "capitalStarters": [
+      "Oo",
+      "Ah",
+      "Iyo"
+    ],
+    "lowerStarters": [
+      "oo",
+      "ah",
+      "iyo"
+    ],
+    "returnTitles": [
+      "Go",
+      "Search",
+      "Send",
+      "Done",
+      "Next",
+      "Join",
+      "Route"
+    ]
+  },
+  "files": [
+    {
+      "name": "so_50k.txt",
+      "sha256": "c542a7d34762ea7d17ae1f6748e6dd94720b0f4efebce027cdbb1517fead2695",
+      "size": 310808
+    }
+  ]
+}

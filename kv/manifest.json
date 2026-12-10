@@ -1,0 +1,51 @@
+{
+  "code": "kv",
+  "version": 4,
+  "spec": {
+    "label": "КОМ",
+    "name": "Коми",
+    "abc": "АБВ",
+    "currency": "₽",
+    "alphabet": "абвгдежзийклмнопрстуфхцчшщъыьэюяёіӧ",
+    "neighbourRows": "йцукенгшщзх фывапролджэ ячсмитьбю",
+    "layoutRows": "йцукенгшщзх фывапролджэ ячсмитьбю",
+    "wideSlots": 11,
+    "singles": "",
+    "apostrophe": false,
+    "alts": {
+      "е": [
+        "ё"
+      ],
+      "ь": [
+        "ъ"
+      ]
+    },
+    "capitalStarters": [
+      "Да",
+      "Коми",
+      "Тайӧ"
+    ],
+    "lowerStarters": [
+      "да",
+      "коми",
+      "тайӧ"
+    ],
+    "returnTitles": [
+      "Go",
+      "Search",
+      "Send",
+      "Done",
+      "Next",
+      "Join",
+      "Route"
+    ],
+    "topRow": "іӧ"
+  },
+  "files": [
+    {
+      "name": "kv_50k.txt",
+      "sha256": "a183b7c601c34a8799a9b1d9d081d2e64a140ab7eaee8c48b726b97fd4a6eb08",
+      "size": 396451
+    }
+  ]
+}

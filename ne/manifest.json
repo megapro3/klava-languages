@@ -1,0 +1,50 @@
+{
+  "code": "ne",
+  "version": 4,
+  "spec": {
+    "label": "नेपा",
+    "name": "नेपाली",
+    "abc": "कखग",
+    "currency": "₨",
+    "alphabet": "ँंःअआइईउऊऋएऐओऔकखगघङचछजझञटठडढणतथदधनऩपफबभमयरऱलळऴवशषसह़ािीुूृेैोौ्",
+    "neighbourRows": "ौैाीूबहगदजड़ ोे्िुपरकतचट ंमनवलसय",
+    "layoutRows": "ौैाीूबहगदजड़ ोे्िुपरकतचट ंमनवलसय",
+    "wideSlots": 12,
+    "singles": "",
+    "apostrophe": false,
+    "alts": {
+      "्": [
+        "ृ",
+        "ः",
+        "ऋ"
+      ]
+    },
+    "capitalStarters": [
+      "थियो",
+      "पनि",
+      "हो"
+    ],
+    "lowerStarters": [
+      "थियो",
+      "पनि",
+      "हो"
+    ],
+    "returnTitles": [
+      "Go",
+      "Search",
+      "Send",
+      "Done",
+      "Next",
+      "Join",
+      "Route"
+    ],
+    "shiftRows": "औऐआईऊभङघधझढञ ओएअइउफऱखथछठ ँणऩऴळशष"
+  },
+  "files": [
+    {
+      "name": "ne_50k.txt",
+      "sha256": "4a5c6d670b40cb57bf378197fc8618f8f62fc19811bb72bcb99c2f4fc241af42",
+      "size": 1230449
+    }
+  ]
+}

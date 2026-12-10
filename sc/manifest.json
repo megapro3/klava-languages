@@ -1,0 +1,60 @@
+{
+  "code": "sc",
+  "version": 4,
+  "spec": {
+    "label": "SRD",
+    "name": "Sardu",
+    "abc": "ABC",
+    "currency": "€",
+    "alphabet": "abcdefghijklmnopqrstuvwxyzàèéìòù'",
+    "neighbourRows": "qwertyuiop asdfghjkl zxcvbnm",
+    "layoutRows": "qwertyuiop asdfghjkl zxcvbnm",
+    "wideSlots": 10,
+    "singles": "aeo",
+    "apostrophe": true,
+    "alts": {
+      "a": [
+        "à"
+      ],
+      "e": [
+        "è",
+        "é"
+      ],
+      "i": [
+        "ì"
+      ],
+      "o": [
+        "ò"
+      ],
+      "u": [
+        "ù"
+      ]
+    },
+    "capitalStarters": [
+      "De",
+      "Su",
+      "Sa"
+    ],
+    "lowerStarters": [
+      "de",
+      "su",
+      "sa"
+    ],
+    "returnTitles": [
+      "Go",
+      "Search",
+      "Send",
+      "Done",
+      "Next",
+      "Join",
+      "Route"
+    ]
+  },
+  "files": [
+    {
+      "name": "sc_50k.txt",
+      "sha256": "55dfe1c3f00a3232de47167b08f439e08aa3f1bc6a6999709ad17032a4758478",
+      "size": 394623
+    }
+  ]
+}

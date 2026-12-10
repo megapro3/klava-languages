@@ -1,0 +1,51 @@
+{
+  "code": "ba",
+  "version": 4,
+  "spec": {
+    "label": "БАШ",
+    "name": "Башҡортса",
+    "abc": "АБВ",
+    "currency": "₽",
+    "alphabet": "абвгдежзийклмнопрстуфхцчшщъыьэюяёәөүғҡңҙҫһ",
+    "neighbourRows": "йцукенгшщзх фывапролджэ ячсмитьбю",
+    "layoutRows": "йцукенгшщзх фывапролджэ ячсмитьбю",
+    "wideSlots": 11,
+    "singles": "уә",
+    "apostrophe": false,
+    "alts": {
+      "е": [
+        "ё"
+      ],
+      "ь": [
+        "ъ"
+      ]
+    },
+    "capitalStarters": [
+      "Һәм",
+      "Менән",
+      "Бер"
+    ],
+    "lowerStarters": [
+      "һәм",
+      "менән",
+      "бер"
+    ],
+    "returnTitles": [
+      "Go",
+      "Search",
+      "Send",
+      "Done",
+      "Next",
+      "Join",
+      "Route"
+    ],
+    "topRow": "әөүғҡңҙҫһ"
+  },
+  "files": [
+    {
+      "name": "ba_50k.txt",
+      "sha256": "77f467f6d2621f9f6be8ec5120a3a6740451bf61dbed50ebc2ceef762a638213",
+      "size": 993969
+    }
+  ]
+}

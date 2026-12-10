@@ -1,0 +1,43 @@
+{
+  "code": "rw",
+  "version": 4,
+  "spec": {
+    "label": "KIN",
+    "name": "Kinyarwanda",
+    "abc": "ABC",
+    "currency": "$",
+    "alphabet": "abcdefghijklmnopqrstuvwxyz'",
+    "neighbourRows": "qwertyuiop asdfghjkl zxcvbnm",
+    "layoutRows": "qwertyuiop asdfghjkl zxcvbnm",
+    "wideSlots": 10,
+    "singles": "",
+    "apostrophe": true,
+    "alts": {},
+    "capitalStarters": [
+      "Mu",
+      "Ko",
+      "Ku"
+    ],
+    "lowerStarters": [
+      "mu",
+      "ko",
+      "ku"
+    ],
+    "returnTitles": [
+      "Go",
+      "Search",
+      "Send",
+      "Done",
+      "Next",
+      "Join",
+      "Route"
+    ]
+  },
+  "files": [
+    {
+      "name": "rw_50k.txt",
+      "sha256": "04ac6aa3ce28cbab0782ecd7e0ecace92d480ee1a657b9ddbb4e961617b4ad67",
+      "size": 309949
+    }
+  ]
+}

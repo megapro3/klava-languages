@@ -1,0 +1,50 @@
+{
+  "code": "pa",
+  "version": 4,
+  "spec": {
+    "label": "ਪੰਜ",
+    "name": "ਪੰਜਾਬੀ",
+    "abc": "ਕਖਗ",
+    "currency": "₹",
+    "alphabet": "ਁਂਅਆਇਈਉਊਏਐਓਔਕਖਗਘਙਚਛਜਝਞਟਠਡਢਣਤਥਦਧਨਪਫਬਭਮਯਰਲਲ਼ਵਸ਼ਸਹ਼ਾਿੀੁੂੇੈੋੌ੍ੜੰੱ",
+    "neighbourRows": "ੌੈਾੀੂਬਹਗਦਜਡ਼ ੋੇ੍ਿੁਪਰਕਤਚਟ ਂਮਨਵਲਸਯ",
+    "layoutRows": "ੌੈਾੀੂਬਹਗਦਜਡ਼ ੋੇ੍ਿੁਪਰਕਤਚਟ ਂਮਨਵਲਸਯ",
+    "wideSlots": 12,
+    "singles": "",
+    "apostrophe": false,
+    "alts": {
+      "੍": [
+        "ੱ",
+        "ੰ",
+        "ੜ"
+      ]
+    },
+    "capitalStarters": [
+      "ਹੈ",
+      "ਦੇ",
+      "ਵਿੱਚ"
+    ],
+    "lowerStarters": [
+      "ਹੈ",
+      "ਦੇ",
+      "ਵਿੱਚ"
+    ],
+    "returnTitles": [
+      "Go",
+      "Search",
+      "Send",
+      "Done",
+      "Next",
+      "Join",
+      "Route"
+    ],
+    "shiftRows": "ਔਐਆਈਊਭਙਘਧਝਢਞ ਓਏਅਇਉਫਰਖਥਛਠ ਁਣਨਵਲ਼ਸ਼ਯ"
+  },
+  "files": [
+    {
+      "name": "pa_50k.txt",
+      "sha256": "0368d9a203113856880a1ac58cae9a1f4387fefdedddace0dd2639261185a25d",
+      "size": 786923
+    }
+  ]
+}

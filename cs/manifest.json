@@ -1,0 +1,86 @@
+{
+  "code": "cs",
+  "version": 4,
+  "spec": {
+    "label": "CES",
+    "name": "Čeština",
+    "abc": "ABC",
+    "currency": "€",
+    "alphabet": "abcdefghijklmnopqrstuvwxyzáčďéěíňóřšťúůýž",
+    "neighbourRows": "qwertzuiop asdfghjkl yxcvbnm",
+    "layoutRows": "qwertzuiop asdfghjkl yxcvbnm",
+    "wideSlots": 10,
+    "singles": "aikosuvz",
+    "apostrophe": false,
+    "alts": {
+      "a": [
+        "á"
+      ],
+      "c": [
+        "č"
+      ],
+      "d": [
+        "ď"
+      ],
+      "e": [
+        "é",
+        "ě"
+      ],
+      "i": [
+        "í"
+      ],
+      "n": [
+        "ň"
+      ],
+      "o": [
+        "ó"
+      ],
+      "r": [
+        "ř"
+      ],
+      "s": [
+        "š"
+      ],
+      "t": [
+        "ť"
+      ],
+      "u": [
+        "ú",
+        "ů"
+      ],
+      "y": [
+        "ý"
+      ],
+      "z": [
+        "ž"
+      ]
+    },
+    "capitalStarters": [
+      "To",
+      "Se",
+      "Je"
+    ],
+    "lowerStarters": [
+      "to",
+      "se",
+      "je"
+    ],
+    "returnTitles": [
+      "Přejít",
+      "Hledat",
+      "Odeslat",
+      "Hotovo",
+      "Další",
+      "Připojit",
+      "Trasa"
+    ],
+    "paste": "Vložit"
+  },
+  "files": [
+    {
+      "name": "cs_50k.txt",
+      "sha256": "39dec0773a2d267e25ef019b3c15a0540fec6b5b4c147c54f8db51a9a7ea4498",
+      "size": 651767
+    }
+  ]
+}

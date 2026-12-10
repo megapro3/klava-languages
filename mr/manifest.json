@@ -1,0 +1,53 @@
+{
+  "code": "mr",
+  "version": 4,
+  "spec": {
+    "label": "मरा",
+    "name": "मराठी",
+    "abc": "कखग",
+    "currency": "₹",
+    "alphabet": "ँंःअआइईउऊएऐऑओऔकखगघङचछजझञटठडढणतथदधनऩपफबभमयरऱलळऴवशषसह़ािीुूृॅेैॉोौ्ॲ",
+    "neighbourRows": "ौैाीूबहगदजड़ ोे्िुपरकतचट ंमनवलसय",
+    "layoutRows": "ौैाीूबहगदजड़ ोे्िुपरकतचट ंमनवलसय",
+    "wideSlots": 12,
+    "singles": "",
+    "apostrophe": false,
+    "alts": {
+      "्": [
+        "ृ",
+        "ॉ",
+        "ॅ",
+        "ऑ",
+        "ः",
+        "ॲ"
+      ]
+    },
+    "capitalStarters": [
+      "आहे",
+      "आणि",
+      "या"
+    ],
+    "lowerStarters": [
+      "आहे",
+      "आणि",
+      "या"
+    ],
+    "returnTitles": [
+      "Go",
+      "Search",
+      "Send",
+      "Done",
+      "Next",
+      "Join",
+      "Route"
+    ],
+    "shiftRows": "औऐआईऊभङघधझढञ ओएअइउफऱखथछठ ँणऩऴळशष"
+  },
+  "files": [
+    {
+      "name": "mr_50k.txt",
+      "sha256": "636df8764ef92ed565dc050fc7ac510bdae4b2e1f99511b1fd3e082c56a70163",
+      "size": 1292054
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "code": "lv",
+  "version": 4,
+  "spec": {
+    "label": "LAV",
+    "name": "Latviešu",
+    "abc": "ABC",
+    "currency": "€",
+    "alphabet": "abcdefghijklmnopqrstuvwxyzāčēģīķļņšūž",
+    "neighbourRows": "qwertyuiop asdfghjkl zxcvbnm",
+    "layoutRows": "qwertyuiop asdfghjkl zxcvbnm",
+    "wideSlots": 10,
+    "singles": "",
+    "apostrophe": false,
+    "alts": {
+      "a": [
+        "ā"
+      ],
+      "c": [
+        "č"
+      ],
+      "e": [
+        "ē"
+      ],
+      "g": [
+        "ģ"
+      ],
+      "i": [
+        "ī"
+      ],
+      "k": [
+        "ķ"
+      ],
+      "l": [
+        "ļ"
+      ],
+      "n": [
+        "ņ"
+      ],
+      "s": [
+        "š"
+      ],
+      "u": [
+        "ū"
+      ],
+      "z": [
+        "ž"
+      ]
+    },
+    "capitalStarters": [
+      "Ir",
+      "Es",
+      "Tu"
+    ],
+    "lowerStarters": [
+      "ir",
+      "es",
+      "tu"
+    ],
+    "returnTitles": [
+      "Aiziet",
+      "Meklēt",
+      "Sūtīt",
+      "Gatavs",
+      "Tālāk",
+      "Pievienoties",
+      "Maršruts"
+    ],
+    "paste": "Ielīmēt"
+  },
+  "files": [
+    {
+      "name": "lv_50k.txt",
+      "sha256": "5a4c36d8132c69b48f63ab87c664a0d12d593040aac27505a70c03b077f33502",
+      "size": 573138
+    }
+  ]
+}

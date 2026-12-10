@@ -1,0 +1,54 @@
+{
+  "code": "sl",
+  "version": 4,
+  "spec": {
+    "label": "SLV",
+    "name": "Slovenščina",
+    "abc": "ABC",
+    "currency": "€",
+    "alphabet": "abcdefghijklmnopqrstuvwxyzčšž",
+    "neighbourRows": "qwertzuiop asdfghjkl yxcvbnm",
+    "layoutRows": "qwertzuiop asdfghjkl yxcvbnm",
+    "wideSlots": 10,
+    "singles": "aikosuvz",
+    "apostrophe": false,
+    "alts": {
+      "c": [
+        "č"
+      ],
+      "s": [
+        "š"
+      ],
+      "z": [
+        "ž"
+      ]
+    },
+    "capitalStarters": [
+      "Je",
+      "Ne",
+      "Da"
+    ],
+    "lowerStarters": [
+      "je",
+      "ne",
+      "da"
+    ],
+    "returnTitles": [
+      "Pojdi",
+      "Išči",
+      "Pošlji",
+      "Končano",
+      "Naprej",
+      "Pridruži se",
+      "Pot"
+    ],
+    "paste": "Prilepi"
+  },
+  "files": [
+    {
+      "name": "sl_50k.txt",
+      "sha256": "8f748d88dc2bf387681636452aeb386bb7fddc544cb20a7f974474325ba38356",
+      "size": 616768
+    }
+  ]
+}

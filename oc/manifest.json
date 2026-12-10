@@ -1,0 +1,65 @@
+{
+  "code": "oc",
+  "version": 4,
+  "spec": {
+    "label": "OCI",
+    "name": "Occitan",
+    "abc": "ABC",
+    "currency": "€",
+    "alphabet": "abcdefghijklmnopqrstuvwxyzàáçéèíóòú'",
+    "neighbourRows": "qwertyuiop asdfghjkl zxcvbnm",
+    "layoutRows": "qwertyuiop asdfghjkl zxcvbnm",
+    "wideSlots": 10,
+    "singles": "a",
+    "apostrophe": true,
+    "alts": {
+      "a": [
+        "à",
+        "á"
+      ],
+      "c": [
+        "ç"
+      ],
+      "e": [
+        "é",
+        "è"
+      ],
+      "i": [
+        "í"
+      ],
+      "o": [
+        "ó",
+        "ò"
+      ],
+      "u": [
+        "ú"
+      ]
+    },
+    "capitalStarters": [
+      "De",
+      "La",
+      "Lo"
+    ],
+    "lowerStarters": [
+      "de",
+      "la",
+      "lo"
+    ],
+    "returnTitles": [
+      "Go",
+      "Search",
+      "Send",
+      "Done",
+      "Next",
+      "Join",
+      "Route"
+    ]
+  },
+  "files": [
+    {
+      "name": "oc_50k.txt",
+      "sha256": "399cc5634b23c4f6541d0aeb4336eee201891b848c055f6b6741e1fe1fff04b3",
+      "size": 561720
+    }
+  ]
+}

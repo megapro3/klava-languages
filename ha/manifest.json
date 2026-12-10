@@ -1,0 +1,53 @@
+{
+  "code": "ha",
+  "version": 4,
+  "spec": {
+    "label": "HAU",
+    "name": "Hausa",
+    "abc": "ABC",
+    "currency": "₦",
+    "alphabet": "abcdefghijklmnopqrstuvwxyzɓɗƙ'",
+    "neighbourRows": "qwertyuiop asdfghjkl zxcvbnm",
+    "layoutRows": "qwertyuiop asdfghjkl zxcvbnm",
+    "wideSlots": 10,
+    "singles": "a",
+    "apostrophe": true,
+    "alts": {
+      "b": [
+        "ɓ"
+      ],
+      "d": [
+        "ɗ"
+      ],
+      "k": [
+        "ƙ"
+      ]
+    },
+    "capitalStarters": [
+      "Da",
+      "Ta",
+      "Ya"
+    ],
+    "lowerStarters": [
+      "da",
+      "ta",
+      "ya"
+    ],
+    "returnTitles": [
+      "Go",
+      "Search",
+      "Send",
+      "Done",
+      "Next",
+      "Join",
+      "Route"
+    ]
+  },
+  "files": [
+    {
+      "name": "ha_50k.txt",
+      "sha256": "cd8ce629843c92a9ffee7d00e1a5cd23365cd16a2884c12d094fdfb9a41fa913",
+      "size": 149661
+    }
+  ]
+}

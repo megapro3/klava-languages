@@ -1,0 +1,90 @@
+{
+  "code": "sk",
+  "version": 4,
+  "spec": {
+    "label": "SLK",
+    "name": "Slovenčina",
+    "abc": "ABC",
+    "currency": "€",
+    "alphabet": "abcdefghijklmnopqrstuvwxyzáäčďéíĺľňóôŕšťúýž",
+    "neighbourRows": "qwertzuiop asdfghjkl yxcvbnm",
+    "layoutRows": "qwertzuiop asdfghjkl yxcvbnm",
+    "wideSlots": 10,
+    "singles": "aikosuvz",
+    "apostrophe": false,
+    "alts": {
+      "a": [
+        "á",
+        "ä"
+      ],
+      "c": [
+        "č"
+      ],
+      "d": [
+        "ď"
+      ],
+      "e": [
+        "é"
+      ],
+      "i": [
+        "í"
+      ],
+      "l": [
+        "ĺ",
+        "ľ"
+      ],
+      "n": [
+        "ň"
+      ],
+      "o": [
+        "ó",
+        "ô"
+      ],
+      "r": [
+        "ŕ"
+      ],
+      "s": [
+        "š"
+      ],
+      "t": [
+        "ť"
+      ],
+      "u": [
+        "ú"
+      ],
+      "y": [
+        "ý"
+      ],
+      "z": [
+        "ž"
+      ]
+    },
+    "capitalStarters": [
+      "To",
+      "Sa",
+      "Je"
+    ],
+    "lowerStarters": [
+      "to",
+      "sa",
+      "je"
+    ],
+    "returnTitles": [
+      "Prejsť",
+      "Hľadať",
+      "Odoslať",
+      "Hotovo",
+      "Ďalej",
+      "Pripojiť",
+      "Trasa"
+    ],
+    "paste": "Vložiť"
+  },
+  "files": [
+    {
+      "name": "sk_50k.txt",
+      "sha256": "8e3efad677387786186bbebc900c31d7b4dbe4fd775bd95cc4e9b6c593aa820a",
+      "size": 616001
+    }
+  ]
+}

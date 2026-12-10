@@ -1,0 +1,61 @@
+{
+  "code": "gl",
+  "version": 4,
+  "spec": {
+    "label": "GLG",
+    "name": "Galego",
+    "abc": "ABC",
+    "currency": "€",
+    "alphabet": "abcdefghijklmnopqrstuvwxyzñáéíóúü",
+    "neighbourRows": "qwertyuiop asdfghjklñ zxcvbnm",
+    "layoutRows": "qwertyuiop asdfghjklñ zxcvbnm",
+    "wideSlots": 10,
+    "singles": "aeo",
+    "apostrophe": false,
+    "alts": {
+      "a": [
+        "á"
+      ],
+      "e": [
+        "é"
+      ],
+      "i": [
+        "í"
+      ],
+      "o": [
+        "ó"
+      ],
+      "u": [
+        "ú",
+        "ü"
+      ]
+    },
+    "capitalStarters": [
+      "Que",
+      "Non",
+      "De"
+    ],
+    "lowerStarters": [
+      "que",
+      "non",
+      "de"
+    ],
+    "returnTitles": [
+      "Ir",
+      "Buscar",
+      "Enviar",
+      "Feito",
+      "Seguinte",
+      "Unirse",
+      "Ruta"
+    ],
+    "paste": "Pegar"
+  },
+  "files": [
+    {
+      "name": "gl_50k.txt",
+      "sha256": "bc6c527f4410a44a779482707cd9399a41da28249a8ec1ce9f23cbf8124d0d57",
+      "size": 480725
+    }
+  ]
+}

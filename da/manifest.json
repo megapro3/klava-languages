@@ -1,0 +1,51 @@
+{
+  "code": "da",
+  "version": 4,
+  "spec": {
+    "label": "DAN",
+    "name": "Dansk",
+    "abc": "ABC",
+    "currency": "$",
+    "alphabet": "abcdefghijklmnopqrstuvwxyzåæøéá",
+    "neighbourRows": "qwertyuiopå asdfghjklæø zxcvbnm",
+    "layoutRows": "qwertyuiopå asdfghjklæø zxcvbnm",
+    "wideSlots": 11,
+    "singles": "iå",
+    "apostrophe": false,
+    "alts": {
+      "e": [
+        "é"
+      ],
+      "a": [
+        "á"
+      ]
+    },
+    "capitalStarters": [
+      "Jeg",
+      "Det",
+      "Er"
+    ],
+    "lowerStarters": [
+      "jeg",
+      "det",
+      "er"
+    ],
+    "returnTitles": [
+      "Start",
+      "Søg",
+      "Send",
+      "Færdig",
+      "Næste",
+      "Deltag",
+      "Rute"
+    ],
+    "paste": "Indsæt"
+  },
+  "files": [
+    {
+      "name": "da_50k.txt",
+      "sha256": "e676ba43d2a37135648caf3ef81d52cb319e18827bbc732b1bf8c438103af617",
+      "size": 608925
+    }
+  ]
+}

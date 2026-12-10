@@ -1,0 +1,62 @@
+{
+  "code": "eo",
+  "version": 4,
+  "spec": {
+    "label": "EPO",
+    "name": "Esperanto",
+    "abc": "ABC",
+    "currency": "€",
+    "alphabet": "abcdefghijklmnopqrstuvwxyzĉĝĥĵŝŭ",
+    "neighbourRows": "qwertyuiop asdfghjkl zxcvbnm",
+    "layoutRows": "qwertyuiop asdfghjkl zxcvbnm",
+    "wideSlots": 10,
+    "singles": "",
+    "apostrophe": false,
+    "alts": {
+      "c": [
+        "ĉ"
+      ],
+      "g": [
+        "ĝ"
+      ],
+      "h": [
+        "ĥ"
+      ],
+      "j": [
+        "ĵ"
+      ],
+      "s": [
+        "ŝ"
+      ],
+      "u": [
+        "ŭ"
+      ]
+    },
+    "capitalStarters": [
+      "La",
+      "Mi",
+      "Vi"
+    ],
+    "lowerStarters": [
+      "la",
+      "mi",
+      "vi"
+    ],
+    "returnTitles": [
+      "Go",
+      "Search",
+      "Send",
+      "Done",
+      "Next",
+      "Join",
+      "Route"
+    ]
+  },
+  "files": [
+    {
+      "name": "eo_50k.txt",
+      "sha256": "73a363d3358f48659f9128d62c6dd0bfbc2541fcd8c8dc7cb9932921eb7e01ca",
+      "size": 173071
+    }
+  ]
+}

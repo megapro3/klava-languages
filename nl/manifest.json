@@ -1,0 +1,63 @@
+{
+  "code": "nl",
+  "version": 4,
+  "spec": {
+    "label": "NLD",
+    "name": "Nederlands",
+    "abc": "ABC",
+    "currency": "€",
+    "alphabet": "abcdefghijklmnopqrstuvwxyzéëèïóöüá'",
+    "neighbourRows": "qwertyuiop asdfghjkl zxcvbnm",
+    "layoutRows": "qwertyuiop asdfghjkl zxcvbnm",
+    "wideSlots": 10,
+    "singles": "u",
+    "apostrophe": true,
+    "alts": {
+      "e": [
+        "é",
+        "ë",
+        "è"
+      ],
+      "i": [
+        "ï"
+      ],
+      "o": [
+        "ó",
+        "ö"
+      ],
+      "u": [
+        "ü"
+      ],
+      "a": [
+        "á"
+      ]
+    },
+    "capitalStarters": [
+      "Ik",
+      "Je",
+      "Het"
+    ],
+    "lowerStarters": [
+      "ik",
+      "je",
+      "het"
+    ],
+    "returnTitles": [
+      "Ga",
+      "Zoek",
+      "Verstuur",
+      "Gereed",
+      "Volgende",
+      "Verbind",
+      "Route"
+    ],
+    "paste": "Plak"
+  },
+  "files": [
+    {
+      "name": "nl_50k.txt",
+      "sha256": "b10157944e656c70dcfcbf9f79d346830034ab6b03c785babf2644be4d0a4642",
+      "size": 640528
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "code": "os",
+  "version": 4,
+  "spec": {
+    "label": "ИРО",
+    "name": "Ирон",
+    "abc": "АБВ",
+    "currency": "₽",
+    "alphabet": "абвгдежзийклмнопрстуфхцчшщъыьэюяёӕ",
+    "neighbourRows": "йцукенгшщзх фывапролджэ ячсмитьбю",
+    "layoutRows": "йцукенгшщзх фывапролджэ ячсмитьбю",
+    "wideSlots": 11,
+    "singles": "",
+    "apostrophe": false,
+    "alts": {
+      "е": [
+        "ё"
+      ],
+      "ь": [
+        "ъ"
+      ]
+    },
+    "capitalStarters": [
+      "Ӕмӕ",
+      "Йӕ",
+      "Сӕ"
+    ],
+    "lowerStarters": [
+      "ӕмӕ",
+      "йӕ",
+      "сӕ"
+    ],
+    "returnTitles": [
+      "Go",
+      "Search",
+      "Send",
+      "Done",
+      "Next",
+      "Join",
+      "Route"
+    ],
+    "topRow": "ӕ"
+  },
+  "files": [
+    {
+      "name": "os_50k.txt",
+      "sha256": "9e9bb77bdbaf31f692610628eb56477365774fa12ed143fafe861d791eb6ab45",
+      "size": 448276
+    }
+  ]
+}
