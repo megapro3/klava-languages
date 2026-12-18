@@ -1,0 +1,44 @@
+{
+  "code": "zht",
+  "version": 3,
+  "spec": {
+    "label": "繁",
+    "name": "中文繁體",
+    "abc": "ABC",
+    "currency": "$",
+    "alphabet": "abcdefghijklmnopqrstuvwxyz",
+    "neighbourRows": "qwertyuiop asdfghjkl zxcvbnm",
+    "layoutRows": "qwertyuiop asdfghjkl zxcvbnm",
+    "wideSlots": 10,
+    "singles": "abcdefghijklmnopqrstuvwxyz",
+    "apostrophe": false,
+    "alts": {},
+    "capitalStarters": [
+      "我",
+      "你",
+      "好"
+    ],
+    "lowerStarters": [
+      "我",
+      "你",
+      "好"
+    ],
+    "returnTitles": [
+      "前往",
+      "搜尋",
+      "傳送",
+      "完成",
+      "下一步",
+      "加入",
+      "路線"
+    ],
+    "paste": "貼上"
+  },
+  "files": [
+    {
+      "name": "zht_50k.txt",
+      "sha256": "d9f9ccedb8a890c7f616b77b994786d335413d02939852e1155fe7debcb8db2f",
+      "size": 1951297
+    }
+  ]
+}

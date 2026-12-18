@@ -1,0 +1,44 @@
+{
+  "code": "zh",
+  "version": 4,
+  "spec": {
+    "label": "中",
+    "name": "中文",
+    "abc": "ABC",
+    "currency": "¥",
+    "alphabet": "abcdefghijklmnopqrstuvwxyz",
+    "neighbourRows": "qwertyuiop asdfghjkl zxcvbnm",
+    "layoutRows": "qwertyuiop asdfghjkl zxcvbnm",
+    "wideSlots": 10,
+    "singles": "abcdefghijklmnopqrstuvwxyz",
+    "apostrophe": false,
+    "alts": {},
+    "capitalStarters": [
+      "我",
+      "你",
+      "好"
+    ],
+    "lowerStarters": [
+      "我",
+      "你",
+      "好"
+    ],
+    "returnTitles": [
+      "前往",
+      "搜索",
+      "发送",
+      "完成",
+      "下一步",
+      "加入",
+      "路线"
+    ],
+    "paste": "粘贴"
+  },
+  "files": [
+    {
+      "name": "zh_50k.txt",
+      "sha256": "2308ecabae1fd958d93a3cdbd5219f46a0fd0579ce59b50b4975a62ffbeb8127",
+      "size": 1950535
+    }
+  ]
+}

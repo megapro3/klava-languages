@@ -587,6 +587,18 @@
       "name": "粵語 (Jyutping)",
       "version": 2,
       "size": 1070197
+    },
+    {
+      "code": "zh",
+      "name": "中文 (拼音)",
+      "version": 4,
+      "size": 1950535
+    },
+    {
+      "code": "zht",
+      "name": "中文 繁體 (拼音)",
+      "version": 3,
+      "size": 1951297
     }
   ]
 }
