@@ -1,0 +1,44 @@
+{
+  "code": "ja",
+  "version": 4,
+  "spec": {
+    "label": "日本",
+    "name": "日本語",
+    "abc": "ABC",
+    "currency": "¥",
+    "alphabet": "abcdefghijklmnopqrstuvwxyz",
+    "neighbourRows": "qwertyuiop asdfghjkl zxcvbnm",
+    "layoutRows": "qwertyuiop asdfghjkl zxcvbnm",
+    "wideSlots": 10,
+    "singles": "abcdefghijklmnopqrstuvwxyz",
+    "apostrophe": false,
+    "alts": {},
+    "capitalStarters": [
+      "はい",
+      "今日",
+      "ありがとう"
+    ],
+    "lowerStarters": [
+      "はい",
+      "今日",
+      "ありがとう"
+    ],
+    "returnTitles": [
+      "移動",
+      "検索",
+      "送信",
+      "完了",
+      "次へ",
+      "参加",
+      "ルート"
+    ],
+    "paste": "貼り付け"
+  },
+  "files": [
+    {
+      "name": "ja_50k.txt",
+      "sha256": "756e40101b9b71ebcedd521b8436e789af6ce76cc21f08fb455787e7f37ee8b1",
+      "size": 3686099
+    }
+  ]
+}
